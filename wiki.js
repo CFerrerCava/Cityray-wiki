@@ -99,10 +99,11 @@ function render() {
   openEntryFromHash();
 }
 
-function showAnswer(answer, question, response, matches, generated) {
+function showAnswer(answer, question, response, matches, generated, unavailable = false) {
   const atEnd = conversation.scrollHeight - conversation.clientHeight - conversation.scrollTop < 8;
   const title = generated ? 'Respuesta generada con IA' :
-    matches.length ? `Respuesta de la wiki · ${matches[0].estado}` : 'Consulta sin coincidencias';
+    matches.length ? `Respuesta de la wiki · ${matches[0].estado}` :
+    unavailable ? 'Asistente no disponible' : 'Consulta sin coincidencias';
   answer.replaceChildren(node('p', title, 'message-label'), node('p', response, 'message-text'));
   if (matches.length) {
     answer.append(node('strong', 'Fichas consultadas'));
@@ -140,7 +141,7 @@ async function ask(event) {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ pregunta: question, historial: recentTurns }),
-        signal: AbortSignal.timeout(8000),
+        signal: AbortSignal.timeout(25_000),
       }).catch(() => null);
     }
     if (response) {
@@ -157,8 +158,12 @@ async function ask(event) {
       }
     }
     const { matches, followUp } = searchConversation(entries, question, recentTurns);
-    const fallback = 'La wiki todavía no tiene una respuesta para esta consulta. Prueba con el síntoma, repuesto o función que te interesa.';
-    showAnswer(answer, question, followUp ? followUpFallback : matches[0]?.respuesta ?? fallback, matches, false);
+    const unavailable = remoteAvailable && !response?.ok;
+    const fallback = unavailable
+      ? 'La búsqueda del asistente no está disponible en este momento. Vuelve a intentarlo.'
+      : 'La wiki todavía no tiene una respuesta para esta consulta. Prueba con el síntoma, repuesto o función que te interesa.';
+    const text = matches.length && followUp ? followUpFallback : matches[0]?.respuesta ?? fallback;
+    showAnswer(answer, question, text, matches, false, unavailable);
   } finally {
     for (const control of [askButton, clearChat, ...suggestions]) control.disabled = false;
   }

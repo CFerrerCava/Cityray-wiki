@@ -47,8 +47,10 @@ script del Worker y el [binding AI](https://developers.cloudflare.com/workers-ai
 
 El asistente selecciona el modelo
 [`@cf/meta/llama-3.3-70b-instruct-fp8-fast`](https://developers.cloudflare.com/workers-ai/models/llama-3.3-70b-instruct-fp8-fast/).
-La función en `/api/consulta` recupera hasta tres fichas locales y devuelve
-enlaces a las fichas consultadas junto con la síntesis de Workers AI. El chat
+La función en `/api/consulta` recupera hasta tres fichas locales. Si la búsqueda
+inicial no encuentra una coincidencia, Workers AI puede identificar una ficha
+pertinente por el sentido de la pregunta. El asistente devuelve enlaces a las
+fichas consultadas junto con la síntesis. El chat
 mantiene los tres intercambios más recientes en memoria para entender preguntas
 de seguimiento. Las fichas aportan los datos de la respuesta. Limpiar el chat o
 recargar la página borra el contexto.
