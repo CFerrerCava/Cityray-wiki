@@ -34,11 +34,11 @@ async function findRelevantEntry(ai, question, history) {
     max_tokens: 24,
     temperature: 0,
   });
-  const id = typeof response === 'string' ? response.trim() : '';
-  if (id === 'ninguna') return null;
-  const entry = entryIndex.get(id);
-  if (!entry) throw new Error('Identificador de ficha inválido');
-  return entry;
+  if (typeof response !== 'string' || !response.trim()) {
+    throw new Error('La búsqueda no devolvió una respuesta');
+  }
+  const id = response.trim().replace(/^[`"'\s]+|[`"'.\s]+$/g, '').toLowerCase();
+  return entryIndex.get(id) ?? null;
 }
 
 export async function onRequestPost({ request, env }) {
