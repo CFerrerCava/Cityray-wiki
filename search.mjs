@@ -83,7 +83,7 @@ export function searchConversation(entries, question, history = []) {
   for (const turn of history.slice(-recentTurnLimit).reverse()) {
     if (isFollowUp(turn.pregunta)) continue;
     const matches = searchEntries(entries, turn.pregunta, { assistant: true, limit: 1 });
-    return { matches, followUp: matches.length > 0 };
+    return { matches, followUp: true };
   }
-  return { matches: [], followUp: false };
+  return { matches: [], followUp: true };
 }
