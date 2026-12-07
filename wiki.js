@@ -114,7 +114,11 @@ function showAnswer(answer, question, response, matches, generated, unavailable 
     const answerTop = answer.getBoundingClientRect().top - conversation.getBoundingClientRect().top;
     conversation.scrollTop += Math.max(0, answerTop - 12);
   }
-  recentTurns.push({ pregunta: question, respuesta: matches.length ? response.slice(0, 500) : '' });
+  recentTurns.push({
+    pregunta: question,
+    respuesta: matches.length ? response.slice(0, 500) : '',
+    ficha: matches[0]?.id,
+  });
   if (recentTurns.length > recentTurnLimit) recentTurns.shift();
 }
 
