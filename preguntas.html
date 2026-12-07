@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Busca y filtra las preguntas frecuentes sobre la Geely Cityray en Perú.">
+  <title>Preguntas frecuentes · Cityray Perú Wiki</title>
+  <script>
+    try {
+      const theme = localStorage.getItem('cityray-theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="./wiki.css">
+  <script type="module" src="./wiki.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="brand" href="./">Cityray <span>Perú</span></a>
+      <nav aria-label="Navegación principal">
+        <a href="./#asistente">Asistente</a>
+        <a href="./preguntas.html" aria-current="page">Preguntas frecuentes</a>
+        <button type="button" id="theme-toggle" aria-pressed="false" hidden>Modo oscuro</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="preguntas" class="wrap faq">
+    <h1>Preguntas frecuentes</h1>
+    <div class="filters">
+      <label>Buscar
+        <input id="q" type="search" placeholder="Mantenimiento, CarPlay, GLP…" disabled>
+      </label>
+      <label>Categoría
+        <select id="cat" disabled><option value="">Todas</option></select>
+      </label>
+      <label>Estado de la respuesta
+        <select id="evidence" disabled><option value="">Todos</option></select>
+      </label>
+    </div>
+    <p id="status" role="status">Cargando consultas…</p>
+    <div id="results"></div>
+    <noscript>Activa JavaScript para consultar la wiki.</noscript>
+  </main>
+  <footer class="wrap">Proyecto comunitario independiente de Geely · <a href="./wiki.md">Versión de lectura</a></footer>
+</body>
+</html>

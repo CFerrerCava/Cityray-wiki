@@ -41,7 +41,7 @@ button:disabled { cursor: default; opacity: .55; }
 .brand span { color: var(--accent); }
 nav { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem clamp(.55rem, 2.5vw, 1.4rem); }
 nav a { color: var(--muted); text-decoration: none; font-weight: 650; font-size: .875rem; }
-nav a:hover { color: var(--accent); text-decoration: underline; }
+nav a:hover, nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; }
 #theme-toggle, #clear-chat {
   border: 1px solid var(--control-line);
   border-radius: 2rem;
@@ -56,6 +56,7 @@ nav a:hover { color: var(--accent); text-decoration: underline; }
   color: var(--accent);
 }
 
+.home { padding-bottom: 2.6rem; }
 .intro { padding-block: clamp(2.5rem, 8vw, 5rem) 2.4rem; }
 .intro h1 { margin: 0; font-size: clamp(2.45rem, 8vw, 5rem); line-height: 1; letter-spacing: -.065em; }
 .intro p:not(.eyebrow) { max-width: 37rem; color: var(--muted); font-size: 1.06rem; }
@@ -155,6 +156,7 @@ input, select {
 .references li + li { margin-top: .35rem; }
 
 .faq { padding-block: 2.6rem; scroll-margin-top: 1rem; }
+.faq h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.25rem); letter-spacing: -.045em; }
 .filters {
   grid-template-columns: 1.5fr 1fr 1fr;
   margin-top: 1rem;
