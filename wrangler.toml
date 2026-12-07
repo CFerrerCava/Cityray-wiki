@@ -1,0 +1,11 @@
+name = "cityray-wiki"
+main = "worker.mjs"
+compatibility_date = "2026-12-07"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+run_worker_first = ["/api/consulta"]
+
+[ai]
+binding = "AI"
