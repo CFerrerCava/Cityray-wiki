@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Preguntas frecuentes de propietarios de Geely Cityray en Perú.">
   <title>Cityray Perú Wiki</title>
+  <script>
+    try {
+      const theme = localStorage.getItem('cityray-theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
   <link rel="stylesheet" href="./wiki.css">
   <script type="module" src="./wiki.js"></script>
 </head>
@@ -15,6 +21,7 @@
       <nav aria-label="Navegación principal">
         <a href="#preguntas">Preguntas</a>
         <a href="#asistente">Asistente</a>
+        <button type="button" id="theme-toggle" aria-pressed="false" hidden>Modo oscuro</button>
       </nav>
     </div>
   </header>
@@ -28,20 +35,26 @@
     </section>
 
     <section class="assistant" id="asistente" aria-labelledby="assistant-title">
-      <h2 id="assistant-title">Pregunta a la wiki</h2>
-      <p>Escribe tu consulta. Evita incluir placas, VIN o datos personales.</p>
-      <form id="ask-form">
-        <label class="sr-only" for="question">Tu consulta</label>
-        <input id="question" name="pregunta" type="text" maxlength="500" placeholder="¿Qué aceite usa la Cityray?" required disabled>
-        <button id="ask-button" type="submit" disabled>Preguntar</button>
-      </form>
-      <div id="suggestions" class="suggestions" aria-label="Consultas sugeridas">
-        <button type="button" disabled>¿Cómo conecto Android?</button>
-        <button type="button" disabled>¿Cuánto cuesta el primer mantenimiento?</button>
-        <button type="button" disabled>¿Qué presión deben tener las llantas?</button>
+      <div class="assistant-header">
+        <h2 id="assistant-title">Pregunta a la wiki</h2>
+        <button type="button" id="clear-chat" hidden>Limpiar chat</button>
       </div>
-      <p id="ask-status" class="ask-status" role="status"></p>
-      <div id="answer" class="answer" hidden></div>
+      <div id="conversation" class="conversation" role="log" aria-label="Conversación" tabindex="0">
+        <p class="message message-wiki">Hola. ¿Qué quieres saber sobre tu Cityray?</p>
+      </div>
+      <div class="composer">
+        <div id="suggestions" class="suggestions" role="group" aria-label="Consultas sugeridas">
+          <button type="button" disabled>¿Cómo conecto Android?</button>
+          <button type="button" disabled>¿Cuánto cuesta el primer mantenimiento?</button>
+          <button type="button" disabled>¿Qué presión deben tener las llantas?</button>
+        </div>
+        <form id="ask-form">
+          <label class="sr-only" for="question">Tu consulta</label>
+          <input id="question" name="pregunta" type="text" maxlength="500" placeholder="Escribe tu pregunta…" aria-describedby="chat-privacy" required disabled>
+          <button id="ask-button" type="submit" disabled>Enviar</button>
+        </form>
+        <p id="chat-privacy">Evita incluir placas, VIN o datos personales.</p>
+      </div>
     </section>
 
     <section id="preguntas" class="faq" aria-labelledby="faq-title">

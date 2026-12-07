@@ -8,12 +8,34 @@ const results = document.querySelector('#results');
 const form = document.querySelector('#ask-form');
 const questionInput = document.querySelector('#question');
 const askButton = document.querySelector('#ask-button');
-const askStatus = document.querySelector('#ask-status');
-const answer = document.querySelector('#answer');
+const conversation = document.querySelector('#conversation');
+const greeting = conversation.firstElementChild;
+const clearChat = document.querySelector('#clear-chat');
 const suggestions = [...document.querySelectorAll('#suggestions button')];
+const themeToggle = document.querySelector('#theme-toggle');
+const systemTheme = matchMedia('(prefers-color-scheme: dark)');
 
 let entries = [];
 let remoteAvailable = true;
+
+function updateThemeToggle() {
+  const theme = document.documentElement.dataset.theme;
+  themeToggle.setAttribute('aria-pressed', String(theme ? theme === 'dark' : systemTheme.matches));
+}
+
+themeToggle.addEventListener('click', () => {
+  const theme = themeToggle.getAttribute('aria-pressed') === 'true' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = theme;
+  try {
+    localStorage.setItem('cityray-theme', theme);
+  } catch {
+    // The theme remains active for the current page if browser storage is unavailable.
+  }
+  updateThemeToggle();
+});
+systemTheme.addEventListener('change', updateThemeToggle);
+updateThemeToggle();
+themeToggle.hidden = false;
 
 function node(tag, label, className) {
   const item = document.createElement(tag);
@@ -76,8 +98,11 @@ function render() {
   openEntryFromHash();
 }
 
-function showAnswer(response, matches, generated) {
-  answer.replaceChildren(node('p', response));
+function showAnswer(answer, response, matches, generated) {
+  const atEnd = conversation.scrollHeight - conversation.clientHeight - conversation.scrollTop < 8;
+  const title = generated ? 'Respuesta generada con IA' :
+    matches.length ? `Respuesta de la wiki · ${matches[0].estado}` : 'Consulta sin coincidencias';
+  answer.replaceChildren(node('p', title, 'message-label'), node('p', response, 'message-text'));
   if (matches.length) {
     answer.append(node('strong', 'Fichas consultadas'));
     answer.append(linkList(matches.map(entry => {
@@ -94,9 +119,11 @@ function showAnswer(response, matches, generated) {
       return item;
     })));
   }
-  answer.hidden = false;
-  askStatus.textContent = generated ? 'Respuesta generada con IA' :
-    matches.length ? `Respuesta de la wiki · ${matches[0].estado}` : 'Consulta sin coincidencias';
+  answer.classList.remove('is-pending');
+  if (atEnd) {
+    const answerTop = answer.getBoundingClientRect().top - conversation.getBoundingClientRect().top;
+    conversation.scrollTop += Math.max(0, answerTop - 12);
+  }
 }
 
 async function ask(event) {
@@ -104,43 +131,58 @@ async function ask(event) {
   const question = questionInput.value.trim();
   if (!question || askButton.disabled) return;
 
-  const matches = searchEntries(entries, question, { assistant: true, limit: 3 });
-  const questionWithNoMatch = 'La wiki todavía no tiene una respuesta para esta consulta. Prueba con el síntoma, repuesto o función que te interesa.';
-  if (!matches.length) {
-    showAnswer(questionWithNoMatch, [], false);
-    return;
-  }
+  const userMessage = node('div', '', 'message message-user');
+  userMessage.append(node('p', 'Tú', 'message-label'), node('p', question, 'message-text'));
+  const answer = node('div', '', 'message message-wiki is-pending');
+  answer.append(node('p', 'Buscando en la wiki…', 'message-label'));
+  conversation.append(userMessage, answer);
+  conversation.scrollTop = conversation.scrollHeight;
 
-  askButton.disabled = true;
-  answer.hidden = true;
-  askStatus.textContent = 'Buscando en la wiki…';
+  questionInput.value = '';
+  questionInput.focus({ preventScroll: true });
+  clearChat.hidden = false;
+  for (const control of [askButton, clearChat, ...suggestions]) control.disabled = true;
   try {
+    const matches = searchEntries(entries, question, { assistant: true, limit: 3 });
+    if (!matches.length) {
+      showAnswer(answer, 'La wiki todavía no tiene una respuesta para esta consulta. Prueba con el síntoma, repuesto o función que te interesa.', [], false);
+      return;
+    }
+
+    let response;
     if (remoteAvailable) {
-      const response = await fetch('./api/consulta', {
+      response = await fetch('./api/consulta', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ pregunta: question }),
         signal: AbortSignal.timeout(8000),
-      });
+      }).catch(() => null);
+    }
+    if (response) {
       if ([404, 405, 501].includes(response.status)) remoteAvailable = false;
       if (response.ok) {
-        const data = await response.json();
-        const cited = Array.isArray(data.referencias)
+        const data = await response.json().catch(() => null);
+        const cited = Array.isArray(data?.referencias)
           ? data.referencias.map(id => entries.find(entry => entry.id === id)).filter(Boolean)
           : [];
-        if (typeof data.respuesta === 'string' && data.respuesta.trim() && cited.length) {
-          showAnswer(data.respuesta, cited, data.modo === 'ia');
+        if (typeof data?.respuesta === 'string' && data.respuesta.trim() && cited.length) {
+          showAnswer(answer, data.respuesta, cited, data.modo === 'ia');
           return;
         }
       }
     }
-  } catch {
-    // Use the same ranked wiki entries when the endpoint is unavailable.
+    showAnswer(answer, matches[0].respuesta, matches, false);
   } finally {
-    askButton.disabled = false;
+    for (const control of [askButton, clearChat, ...suggestions]) control.disabled = false;
   }
-  showAnswer(matches[0].respuesta, matches, false);
 }
+
+clearChat.addEventListener('click', () => {
+  conversation.replaceChildren(greeting);
+  questionInput.value = '';
+  questionInput.focus({ preventScroll: true });
+  clearChat.hidden = true;
+});
 
 async function loadWiki() {
   try {
@@ -177,7 +219,7 @@ async function loadWiki() {
     if (location.hash) requestAnimationFrame(() => openEntryFromHash(true));
   } catch {
     status.textContent = 'No se pudieron cargar las consultas. Vuelve a cargar la página.';
-    askStatus.textContent = 'La base de conocimiento no está disponible.';
+    conversation.append(node('p', 'La base de conocimiento no está disponible.', 'message message-wiki'));
   }
 }
 
