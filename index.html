@@ -1,45 +1,67 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-PE">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Preguntas frecuentes de propietarios de Geely Cityray en Perú.">
   <title>Cityray Perú Wiki</title>
-  <style>
-    *{box-sizing:border-box}
-    body{margin:0;font:16px system-ui;background:#f4f6f9;color:#172334}
-    header{background:#14202d;color:white;padding:36px 24px}
-    main,header>div{max-width:900px;margin:auto}
-    main{padding:20px}
-    input,select{padding:12px;border:1px solid #aab4c2;border-radius:8px;font:inherit;width:100%;margin:6px 0}
-    details{background:white;border:1px solid #dce2e9;border-radius:10px;padding:16px;margin:12px 0}
-    summary{font-weight:650;cursor:pointer}
-    small{color:#536477}
-    footer{padding:20px;text-align:center}
-    h1{margin:0}
-    p{line-height:1.6}
-    select {min-width: 0;}
-    details {overflow-wrap: anywhere;}
-  </style>
-  <script src="./wiki.js" defer></script>
+  <link rel="stylesheet" href="./wiki.css">
+  <script type="module" src="./wiki.js"></script>
 </head>
 <body>
-  <header>
-    <div>
-      <small style="color:#b9c8d9">COMMUNITY WIKI</small>
-      <h1>Cityray Perú</h1>
-      <p>Conocimiento de propietarios, en un solo lugar.</p>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="brand" href="./">Cityray <span>Perú</span></a>
+      <nav aria-label="Navegación principal">
+        <a href="#preguntas">Preguntas</a>
+        <a href="#asistente">Asistente</a>
+      </nav>
     </div>
   </header>
-  <main>
-    <p>Borrador comunitario · No es documentación oficial de Geely.</p>
-    <input id="q" type="search" placeholder="Buscar preguntas, PSI, mantenimiento…" aria-label="Buscar" disabled>
-    <select id="cat" aria-label="Categoría" disabled>
-      <option value="">Todas las categorías</option>
-    </select>
-    <p id="status" role="status">Cargando consultas…</p>
-    <div id="results"></div>
-    <noscript>Activa JavaScript para consultar la wiki.</noscript>
+
+  <main class="wrap">
+    <section class="intro" aria-labelledby="titulo">
+      <p class="eyebrow">WIKI DE PROPIETARIOS</p>
+      <h1 id="titulo">Geely Cityray en Perú</h1>
+      <p>Encuentra respuestas sobre tu Cityray, desde la primera entrega hasta el mantenimiento. Las fichas indican de dónde viene cada respuesta.</p>
+      <a class="jump" href="#preguntas">Explorar preguntas <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="assistant" id="asistente" aria-labelledby="assistant-title">
+      <h2 id="assistant-title">Pregunta a la wiki</h2>
+      <p>Escribe tu consulta. Evita incluir placas, VIN o datos personales.</p>
+      <form id="ask-form">
+        <label class="sr-only" for="question">Tu consulta</label>
+        <input id="question" name="pregunta" type="text" maxlength="500" placeholder="¿Qué aceite usa la Cityray?" required disabled>
+        <button id="ask-button" type="submit" disabled>Preguntar</button>
+      </form>
+      <div id="suggestions" class="suggestions" aria-label="Consultas sugeridas">
+        <button type="button" disabled>¿Cómo conecto Android?</button>
+        <button type="button" disabled>¿Cuánto cuesta el primer mantenimiento?</button>
+        <button type="button" disabled>¿Qué presión deben tener las llantas?</button>
+      </div>
+      <p id="ask-status" class="ask-status" role="status"></p>
+      <div id="answer" class="answer" hidden></div>
+    </section>
+
+    <section id="preguntas" class="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Preguntas frecuentes</h2>
+      <div class="filters">
+        <label>Buscar
+          <input id="q" type="search" placeholder="Mantenimiento, CarPlay, GLP…" disabled>
+        </label>
+        <label>Categoría
+          <select id="cat" disabled><option value="">Todas</option></select>
+        </label>
+        <label>Estado de la respuesta
+          <select id="evidence" disabled><option value="">Todos</option></select>
+        </label>
+      </div>
+      <p id="status" role="status">Cargando consultas…</p>
+      <div id="results"></div>
+      <noscript>Activa JavaScript para consultar la wiki.</noscript>
+    </section>
   </main>
-  <footer>Proyecto comunitario independiente</footer>
+  <footer class="wrap">Proyecto comunitario independiente de Geely · <a href="./wiki.md">Versión de lectura</a></footer>
 </body>
 </html>

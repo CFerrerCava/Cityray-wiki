@@ -1,32 +1,65 @@
 # Cityray Perú Wiki
 
-Borrador comunitario con siete consultas revisadas. Revisar con moderadores antes de publicar.
+Wiki independiente con consultas anonimizadas del club de propietarios. La
+búsqueda funciona con las fichas de `knowledge.json` y el asistente puede
+consultarlas desde el navegador o sintetizar una respuesta mediante Workers AI.
 
-## Cloudflare Pages
+## Revisión del chat
 
-En **Workers & Pages → Create → Pages → Connect to Git**, conectar el repositorio
-`CFerrerCava/Cityray-wiki` mediante la integración de GitHub y configurar:
+La exportación abarca del 16 de agosto al 7 de diciembre de 2026. El análisis
+detectó 34,932 registros fechados, de los cuales 26,718 eran mensajes con texto
+utilizable. Se buscaron signos de pregunta y formas como «una consulta» y «alguien
+sabe» en todo el texto, lo que produjo 2,738 candidatos, incluidos comentarios
+fuera de tema y repeticiones. Las fichas consolidan consultas de automóviles por
+tema y aprovechan los mensajes cercanos cuando aclaran la pregunta o su respuesta.
+El recuento de candidatos mide la extracción automática y puede omitir preguntas
+implícitas, multimedia y mensajes borrados.
 
-| Ajuste | Valor |
-| --- | --- |
-| Proyecto | `cityray-peru-wiki` |
-| Rama de producción | `main` |
-| Framework preset | None |
-| Build command | Dejar vacío |
-| Build output directory | `/` |
-| Root directory | Raíz del repositorio |
-| Plan | Free |
+- **Fuente oficial** vincula datos de Geely Perú o de una entidad pública.
+- **Experiencia comunitaria** describe lo que reportaron propietarios y añade
+  una fuente pública cuando está disponible.
+- **Por confirmar** señala una consulta sin evidencia concluyente o una
+  discrepancia entre fuentes.
 
-Con la integración activa, cada push a `main` desencadena un despliegue de producción.
-Cloudflare muestra la URL asignada y el commit en la ficha del despliegue.
+## Probar en local
+
+Ejecuta `python3 -m http.server 3000` desde la raíz y abre
+`http://localhost:3000/`. La búsqueda, los filtros, los enlaces a fichas y las
+respuestas directas funcionan con el servidor estático.
+
+## Cloudflare Workers
+
+El proyecto existente en **Workers & Pages** se llama `cityray-wiki`.
+Para desplegarlo desde la raíz del repositorio en la cuenta de Cloudflare
+que contiene ese Worker, ejecuta con Node.js instalado:
+
+```sh
+node scripts/build-assets.mjs
+npx wrangler login
+npx wrangler deploy
+```
+
+Si el Worker ya está conectado a GitHub, configura **Settings → Builds** con
+`node scripts/build-assets.mjs` como **Build command** y `npx wrangler deploy`
+como **Deploy command**. Despliega desde la rama de producción configurada.
+La configuración está en [wrangler.toml](wrangler.toml). El despliegue activa el
+script del Worker y el [binding AI](https://developers.cloudflare.com/workers-ai/configuration/bindings/).
+
+El asistente selecciona el modelo
+[`@cf/meta/llama-3.3-70b-instruct-fp8-fast`](https://developers.cloudflare.com/workers-ai/models/llama-3.3-70b-instruct-fp8-fast/).
+La función en `/api/consulta` recupera hasta tres fichas locales,
+envía la consulta y sus respuestas a Workers AI y devuelve enlaces a las fichas
+consultadas junto con la síntesis. Si el binding o el modelo no están disponibles,
+el asistente muestra una respuesta de la wiki. Las consultas que corresponden a
+las fichas de seguridad más urgentes se muestran directamente desde la wiki.
+Para comprobar la conexión tras el despliegue, pregunta «¿Qué aceite usa la Cityray?»
+y busca el estado «Respuesta generada con IA».
 
 ## Ampliar la wiki
 
-Agregar entradas a `knowledge.json` con los campos de texto `categoria`, `pregunta`,
-`respuesta` y `estado`. La web carga este archivo y genera el filtro de categorías.
-Actualizar `wiki.md` si se quiere mantener sincronizada su versión de lectura.
-Utilizar resúmenes anonimizados y mantener fuera del repositorio los mensajes
-originales, identificadores y referencias al historial privado.
-
-Para probar en local, ejecutar `python3 -m http.server 3000` desde la raíz y
-abrir `http://localhost:3000/`.
+Cada ficha de `knowledge.json` incluye `id`, `categoria`, `pregunta`, `respuesta`,
+`estado`, `palabras` y `fuentes`. Usa un identificador único y estable para los
+enlaces directos. Las palabras ayudan a reconocer variantes y abreviaturas. Cada
+fuente contiene `nombre` y `url`. Actualiza también `wiki.md` para mantener la
+versión de lectura sincronizada. Mantén las citas privadas, nombres, placas,
+teléfonos, VIN y archivos originales fuera del repositorio.

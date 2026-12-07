@@ -1,44 +1,1390 @@
 [
   {
-    "categoria": "Neumáticos y frenos",
-    "pregunta": "¿Cuántos PSI utilizan los propietarios?",
-    "respuesta": "Se mencionan 30–35 PSI, con referencias a 33 y 35. Son experiencias, no especificaciones oficiales. Verificar la etiqueta del vehículo en frío.",
-    "estado": "Experiencia comunitaria; no validación oficial"
-  },
-  {
+    "id": "android-auto",
     "categoria": "Multimedia y conectividad",
-    "pregunta": "¿Cómo conectar Android a la pantalla?",
-    "respuesta": "Se mencionan CarbitLink para duplicación de pantalla y adaptadores Carlinkit, Inno y Autodo. Confirmar compatibilidad con la versión del vehículo.",
-    "estado": "Experiencia comunitaria; no validación oficial"
+    "pregunta": "¿Cómo conecto un teléfono Android a la pantalla?",
+    "respuesta": "En el club se usa CarbitLink para duplicar la pantalla. También se mencionan adaptadores compatibles con la entrada CarPlay. La ficha peruana lista AutoDo con Apple CarPlay. Comprueba en tu unidad si admite Android Auto y pide una demostración si vas a comprar un adaptador.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "android android auto carbitlink duplicar samsung huawei",
+    "fuentes": [
+      {
+        "nombre": "Equipamiento · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
   },
   {
+    "id": "apple-carplay",
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿La Cityray trae Apple CarPlay y qué es AutoDo?",
+    "respuesta": "La ficha peruana lista AutoDo con Apple CarPlay en Comfort, Exclusive y Signature. Para emparejar, sigue las indicaciones que muestre AutoDo en tu unidad y comprueba si requiere cable o conexión inalámbrica.",
+    "estado": "Fuente oficial",
+    "palabras": "apple iphone autodo ios car play",
+    "fuentes": [
+      {
+        "nombre": "Equipamiento · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "adaptadores",
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿Qué adaptador sirve para Android Auto o para instalar aplicaciones?",
+    "respuesta": "El grupo menciona Carlinkit, Inno y cajas multimedia Android. Pide que lo prueben con tu versión de pantalla y tu teléfono. Comprueba estabilidad, audio, arranque y soporte de devolución. Usa video solo con el vehículo estacionado.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "carlinkit carlink inno adaptador ai box android box usb autodo magic youtube",
+    "fuentes": []
+  },
+  {
+    "id": "hotspot",
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿Por qué no aparece Hotspot aunque mi Cityray sea modelo 2027?",
+    "respuesta": "El club reporta Cityray 2027 tanto con Hotspot como sin esa opción, incluso entre unidades de un mismo concesionario. Con el vehículo estacionado, revisa el menú de conectividad y consulta al taller por la versión de software de tu unidad.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "wifi wi-fi punto acceso datos compartir internet hotspot firmware",
+    "fuentes": []
+  },
+  {
+    "id": "internet-viaje",
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿Hay ayuda para instalar internet satelital en la Cityray?",
+    "respuesta": "En el grupo se planteó instalar Starlink, sin una instalación verificada. Antes de comprar, comprueba cobertura, condiciones de uso en movimiento, alimentación eléctrica y un montaje apropiado para el equipo y el vehículo.",
+    "estado": "Por confirmar",
+    "palabras": "starlink internet satelital antena viaje cobertura carretera wifi",
+    "fuentes": []
+  },
+  {
+    "id": "internet-adaptador",
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿Una caja multimedia necesita chip o puede usar Wi-Fi?",
+    "respuesta": "Depende del dispositivo. Verifica si admite SIM o si se conecta al punto de acceso del celular. El Hotspot de la pantalla y el acceso a internet del adaptador son funciones distintas.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "ai box wifi chip sim datos internet carlinkit",
+    "fuentes": []
+  },
+  {
+    "id": "actualizacion-software",
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿Me pueden actualizar el software de la pantalla en el mantenimiento?",
+    "respuesta": "Hay reportes de citas para actualizar la pantalla y de resultados distintos según unidad. Pide al taller que registre la versión instalada, los síntomas y qué funciones incluye la actualización ofrecida.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "firmware actualización pantalla software wigo gildemeister version",
+    "fuentes": [
+      {
+        "nombre": "Postventa · Geely Perú",
+        "url": "https://geely.pe/postventa/"
+      }
+    ]
+  },
+  {
+    "id": "modo-ingenieria",
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿Puedo activar Hotspot o el asistente de voz desde el menú de ingeniería?",
+    "respuesta": "Hay comentarios sobre el menú de servicio, sin un procedimiento de Geely validado para esas funciones. Pide al taller que compruebe la versión y las opciones disponibles para tu unidad.",
+    "estado": "Por confirmar",
+    "palabras": "modo inge ingeniería ingenieria menú servicio oculto código hotspot voz",
+    "fuentes": [
+      {
+        "nombre": "Red de atención · Geely Perú",
+        "url": "https://geely.pe/red-de-atencion/"
+      }
+    ]
+  },
+  {
+    "id": "hi-geely",
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿Qué hago si el comando de voz se activa mientras converso?",
+    "respuesta": "Algunos propietarios reportaron activaciones involuntarias y ajustes que se pierden. Revisa la configuración de activación por voz con el auto detenido. Si vuelve a ocurrir, registra la versión y pide al taller que compruebe el comportamiento.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "hey geely hi geely comando voz activa conversando micrófono",
+    "fuentes": [
+      {
+        "nombre": "Postventa · Geely Perú",
+        "url": "https://geely.pe/postventa/"
+      }
+    ]
+  },
+  {
+    "id": "waze-ubicacion",
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿Por qué Waze en la pantalla no encuentra mi ubicación?",
+    "respuesta": "Un propietario reportó que la ubicación dependía del teléfono enlazado. Comprueba permisos de ubicación y datos en el celular. Verifica qué conexión estás usando, porque la navegación puede depender del teléfono o del adaptador.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "waze maps ubicación gps navegación mapas carbitlink",
+    "fuentes": []
+  },
+  {
+    "id": "volumen-audio",
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿Por qué la radio suena más fuerte que Spotify o Bluetooth?",
+    "respuesta": "Varios miembros notaron diferencias de volumen al cambiar de fuente. Con el auto detenido, compara el volumen multimedia del teléfono, la normalización de volumen de la aplicación y los ajustes de la pantalla. Si falla un canal o hay distorsión, solicita revisión.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "bluetooth spotify youtube radio volumen parlantes música audio bajo",
+    "fuentes": []
+  },
+  {
+    "id": "reloj-pantalla",
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿Por qué la hora se adelanta o cambia de AM a PM?",
+    "respuesta": "Se reportaron cambios de hora en la pantalla. Revisa zona horaria, sincronización automática y formato de 12 o 24 horas si están disponibles. Si se repite tras reiniciar, anota la versión del software y consúltalo en el taller.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "hora reloj adelanta atraso am pm zona horaria desfase",
+    "fuentes": []
+  },
+  {
+    "id": "apk-pantalla",
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿Instalar aplicaciones no oficiales en la pantalla afecta la garantía?",
+    "respuesta": "El chat no acredita compatibilidad ni cobertura. Antes de modificar el software, pide una confirmación escrita para la unidad y la instalación concretas. La pantalla puede integrar cámaras, mandos y otras funciones del vehículo.",
+    "estado": "Por confirmar",
+    "palabras": "apk app rusa instalar usb root desbloquear apps firmware garantía pantalla",
+    "fuentes": [
+      {
+        "nombre": "Exclusiones de garantía · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "carga-inalambrica",
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿Qué versión tiene carga inalámbrica?",
+    "respuesta": "La ficha peruana la lista en Signature. Si tu unidad la equipa y el teléfono admite carga inalámbrica, revisa su posición y retira accesorios metálicos o una funda gruesa para descartar interferencias.",
+    "estado": "Fuente oficial",
+    "palabras": "cargar cargador qi inducción celular inalámbrico",
+    "fuentes": [
+      {
+        "nombre": "Equipamiento · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "aire-acondicionado",
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿Qué reviso si el aire acondicionado solo sale por el lado del conductor?",
+    "respuesta": "Con el auto parado, verifica el modo de distribución, las rejillas abiertas y los ajustes disponibles. Si una salida sigue sin flujo, registra qué configuración usaste y pide al taller que la compruebe.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "aire acondicionado climatizador aire copiloto asientos atrás atrás salidas rejilla ventilación",
+    "fuentes": [
+      {
+        "nombre": "Red de atención · Geely Perú",
+        "url": "https://geely.pe/red-de-atencion/"
+      }
+    ]
+  },
+  {
+    "id": "bluetooth",
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿Qué reviso si Bluetooth se desconecta o funciona solo para llamadas?",
+    "respuesta": "Con el vehículo detenido, revisa en el teléfono los permisos de llamadas y audio multimedia. Prueba a olvidar el emparejamiento y volver a vincular. Si ocurre con varios teléfonos, registra el síntoma y la versión de la pantalla.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "emparejar conexión bluetooth llamada música se corta desvincular",
+    "fuentes": []
+  },
+  {
+    "id": "pantalla-motor-apagado",
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿Puedo dejar la pantalla encendida con el motor apagado?",
+    "respuesta": "Revisa en el manual si tu unidad dispone de modo accesorios y cuánto tiempo permanece activo. Dejar equipos encendidos con el motor apagado consume batería. El grupo no confirma un procedimiento común a todas las versiones.",
+    "estado": "Por confirmar",
+    "palabras": "pantalla radio sigue prendida motor apagado accesorio acc bateria",
+    "fuentes": []
+  },
+  {
+    "id": "versiones",
+    "categoria": "Versiones y compra",
+    "pregunta": "¿Qué cambia entre Comfort, Exclusive y Signature?",
+    "respuesta": "La ficha peruana muestra tres versiones 1.5T con caja 7DCT. Exclusive añade elementos como techo panorámico y asistencias ADAS. Signature suma, entre otros, maletera eléctrica, carga inalámbrica y memoria para el asiento del conductor. Contrasta la ficha con el año y la unidad cotizada.",
+    "estado": "Fuente oficial",
+    "palabras": "comfort exclusive exclusiva signature full básica comparación diferencias equipamiento",
+    "fuentes": [
+      {
+        "nombre": "Ficha técnica · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      },
+      {
+        "nombre": "Modelo y cotización · Geely Perú",
+        "url": "https://geely.pe/car/cityray/"
+      }
+    ]
+  },
+  {
+    "id": "potencia",
+    "categoria": "Versiones y compra",
+    "pregunta": "¿La Cityray tiene 174 o 163 hp?",
+    "respuesta": "La ficha descargable indica 174 hp para las tres versiones, mientras que la página comercial consultada muestra 163 hp para Signature. Las dos fuentes oficiales discrepan. Pide que el concesionario confirme por escrito la potencia correspondiente a tu año y unidad.",
+    "estado": "Por confirmar",
+    "palabras": "174 163 hp caballos torque motor volvo potencia 1.5 turbo",
+    "fuentes": [
+      {
+        "nombre": "Ficha técnica · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      },
+      {
+        "nombre": "Modelo y cotización · Geely Perú",
+        "url": "https://geely.pe/car/cityray/"
+      }
+    ]
+  },
+  {
+    "id": "parlantes",
+    "categoria": "Versiones y compra",
+    "pregunta": "¿Cuántos parlantes trae cada versión?",
+    "respuesta": "La ficha peruana indica cuatro en Comfort, seis en Exclusive y ocho en Signature.",
+    "estado": "Fuente oficial",
+    "palabras": "parlantes sonido 4 6 8 altavoces sound audio",
+    "fuentes": [
+      {
+        "nombre": "Equipamiento · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "techo-espejos",
+    "categoria": "Versiones y compra",
+    "pregunta": "¿Qué versiones tienen techo panorámico y espejos plegables eléctricos?",
+    "respuesta": "La ficha peruana lista ambos elementos en Exclusive y Signature. Los espejos de Comfort figuran con ajuste eléctrico.",
+    "estado": "Fuente oficial",
+    "palabras": "panorámico sunroof techo espejos plegables abatibles",
+    "fuentes": [
+      {
+        "nombre": "Equipamiento · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "maletera-electrica",
+    "categoria": "Versiones y compra",
+    "pregunta": "¿Qué versión tiene maletera eléctrica?",
+    "respuesta": "Figura en Signature según la ficha peruana. Si investigas una activación o accesorio para otra versión, consulta compatibilidad y cobertura por escrito.",
+    "estado": "Fuente oficial",
+    "palabras": "maletera maletero baúl portón apertura eléctrica cajuela",
+    "fuentes": [
+      {
+        "nombre": "Equipamiento · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "kit-maletero",
+    "categoria": "Versiones y compra",
+    "pregunta": "¿Puedo instalar una maletera eléctrica o agregar apertura manos libres?",
+    "respuesta": "Pide compatibilidad con la versión, integración con sensores y confirmación escrita de garantía. Si tu vehículo ya equipa maletera eléctrica y falla al abrir o cerrar, pide revisión de los mandos y sensores antes de cambiar piezas.",
+    "estado": "Por confirmar",
+    "palabras": "kit maletera eléctrica portón instalación sensor manos libres no abre maletero",
+    "fuentes": [
+      {
+        "nombre": "Red de atención · Geely Perú",
+        "url": "https://geely.pe/red-de-atencion/"
+      }
+    ]
+  },
+  {
+    "id": "dimensiones",
+    "categoria": "Versiones y compra",
+    "pregunta": "¿Cuánto mide y qué capacidad tiene la maletera?",
+    "respuesta": "La ficha indica 4,510 mm de largo, 1,865 mm de ancho, 1,650 mm de alto, 200 mm de despeje y 571 L de maletera. Confirma cómo mide el ancho si la consulta es por una cochera estrecha.",
+    "estado": "Fuente oficial",
+    "palabras": "medidas altura ancho largo despeje suelo maletera litros capacidad baul",
+    "fuentes": [
+      {
+        "nombre": "Ficha técnica · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "compra-precio",
+    "categoria": "Versiones y compra",
+    "pregunta": "¿Cuánto cuesta la Cityray y qué debo pedir en la cotización?",
+    "respuesta": "Solicita el precio final por escrito para la versión y el año modelo, el plazo de entrega y qué extras incluye. En una compra financiada, pide el cronograma y el costo total. Las cifras compartidas en el chat corresponden a negociaciones individuales.",
+    "estado": "Por confirmar",
+    "palabras": "comprar cotizar precio oferta descuento nueva inicial cuotas entrega concesionario",
+    "fuentes": [
+      {
+        "nombre": "Modelo y cotización · Geely Perú",
+        "url": "https://geely.pe/car/cityray/"
+      },
+      {
+        "nombre": "Cotizar · Geely Perú",
+        "url": "https://geely.pe/cotizar-cityray/"
+      }
+    ]
+  },
+  {
+    "id": "entrega",
+    "categoria": "Versiones y compra",
+    "pregunta": "¿Qué debo revisar cuando me entreguen el auto?",
+    "respuesta": "Comprueba versión, kilometraje, estado de pintura y lunas, funcionamiento de mandos y accesorios pactados. Pide que se consignen observaciones en la entrega y conserva acta, factura, documentos de garantía y cotización.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "checklist recepción entrega vehículo 0km accesorios tapetes cobertor manual duplicado llaves",
+    "fuentes": [
+      {
+        "nombre": "Compra de vehículos · Indecopi",
+        "url": "https://consumidor.gob.pe/2023/09/26/lo-que-debe-saber-antes-de-comprar-un-vehiculo-nuevo-usado-o-reacondicionado/"
+      }
+    ]
+  },
+  {
+    "id": "reventa",
+    "categoria": "Versiones y compra",
+    "pregunta": "¿Puedo vender mi Cityray al precio que pagué o darla como parte de pago?",
+    "respuesta": "El chat no establece un valor de reventa. Compara unidades del mismo año, versión y kilometraje, y pide una tasación por escrito si vas a dejarla como parte de pago.",
+    "estado": "Por confirmar",
+    "palabras": "reventa usado depreciación venta parte pago tasación valor",
+    "fuentes": [
+      {
+        "nombre": "Compra de vehículos · Indecopi",
+        "url": "https://consumidor.gob.pe/2023/09/26/lo-que-debe-saber-antes-de-comprar-un-vehiculo-nuevo-usado-o-reacondicionado/"
+      }
+    ]
+  },
+  {
+    "id": "comparar-modelos",
+    "categoria": "Versiones y compra",
+    "pregunta": "¿Cómo comparo la Cityray con la Coolray u otra SUV?",
+    "respuesta": "Compara fichas peruanas del mismo año, espacio, sistemas de seguridad, red de servicio y costo total. Haz una prueba de manejo y solicita la versión exacta de cada cotización. La compatibilidad de accesorios y software se verifica por modelo.",
+    "estado": "Por confirmar",
+    "palabras": "coolray new coolray starray okavango tesla suv carros comparar tamaño modelos",
+    "fuentes": [
+      {
+        "nombre": "Modelo y cotización · Geely Perú",
+        "url": "https://geely.pe/car/cityray/"
+      }
+    ]
+  },
+  {
+    "id": "intervalo-servicio",
     "categoria": "Mantenimiento",
-    "pregunta": "¿Cuánto cuesta el primer mantenimiento?",
-    "respuesta": "Un integrante consulta por una cotización superior a S/ 1,200 en Incamotors; no se confirma tarifa ni alcance. Solicitar presupuesto desglosado.",
-    "estado": "Experiencia comunitaria; no validación oficial"
+    "pregunta": "¿Cada cuántos kilómetros toca el mantenimiento de la Cityray?",
+    "respuesta": "El pasaporte peruano Cityray 2025 organiza el plan en tramos de 10,000 km y 12 meses. Confirma en el documento de tu unidad el plazo aplicable y las condiciones de uso severo. El plan del equipo GLP se consulta por separado.",
+    "estado": "Fuente oficial",
+    "palabras": "primer mantenimiento 10000 10k 15000 20k 12 meses 6 meses kilometraje intervalo",
+    "fuentes": [
+      {
+        "nombre": "Tabla de mantenimiento · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=10"
+      }
+    ]
   },
   {
-    "categoria": "Fallas y soluciones",
-    "pregunta": "¿Qué pasa si falla el medidor de combustible?",
-    "respuesta": "Un propietario reporta una falla desde la entrega y falta de solución. No se confirma la causa ni reparación. Solicitar diagnóstico por garantía.",
-    "estado": "Experiencia comunitaria; no validación oficial"
+    "id": "inspeccion-1000",
+    "categoria": "Mantenimiento",
+    "pregunta": "¿La visita de 1,000 km es cambio de aceite o solo inspección?",
+    "respuesta": "El grupo describe inspecciones de cortesía y visitas relacionadas con activación de GLP, según la entrega. El plan del pasaporte 2025 empieza su tabla en 10,000 km. Pide que te indiquen por escrito qué incluye la cita y si tiene costo.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "1000 1k mil kilometros primera inspección activación entrega aceite",
+    "fuentes": [
+      {
+        "nombre": "Pasaporte Cityray · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf"
+      }
+    ]
   },
   {
-    "categoria": "Garantías y seguros",
-    "pregunta": "¿Instalar una dashcam afecta la garantía?",
-    "respuesta": "Se discuten conexiones a batería y caja de fusibles, sin confirmación de garantía. Consultar por escrito al concesionario antes de modificar el cableado.",
-    "estado": "Experiencia comunitaria; no validación oficial"
+    "id": "costo-servicio",
+    "categoria": "Mantenimiento",
+    "pregunta": "¿Cuánto cuesta el primer mantenimiento y qué incluye?",
+    "respuesta": "En el chat aparece una cotización superior a S/ 1,200 para un primer servicio. Es una referencia histórica de un caso. Solicita precios desglosados para mano de obra, aceite, filtros, inspecciones y trabajos opcionales.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "costo precio cuánto soles 1200 incamotors inka wigo gildemeister 10k 20k taller",
+    "fuentes": [
+      {
+        "nombre": "Postventa · Geely Perú",
+        "url": "https://geely.pe/postventa/"
+      }
+    ]
   },
   {
+    "id": "taller-autorizado",
+    "categoria": "Mantenimiento",
+    "pregunta": "¿Dónde hago el mantenimiento y qué pasa si lo hago fuera de la red autorizada?",
+    "respuesta": "Geely Perú indica acudir a su red autorizada en el pasaporte. Si vas a usar otro taller, pide a Geely el alcance de la garantía y guarda órdenes y facturas con las especificaciones de los insumos.",
+    "estado": "Fuente oficial",
+    "palabras": "taller mantenimiento concesionaria fuera sede incamotors wigo gildemeister garantía red",
+    "fuentes": [
+      {
+        "nombre": "Pasaporte Cityray · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf"
+      },
+      {
+        "nombre": "Postventa · Geely Perú",
+        "url": "https://geely.pe/postventa/"
+      },
+      {
+        "nombre": "Red de atención · Geely Perú",
+        "url": "https://geely.pe/red-de-atencion/"
+      },
+      {
+        "nombre": "Agendar servicio · Geely Perú",
+        "url": "https://serviciotecnico.geely.pe/"
+      }
+    ]
+  },
+  {
+    "id": "mantenimiento-prepagado",
+    "categoria": "Mantenimiento",
+    "pregunta": "¿Cómo comparo un plan de mantenimiento prepagado con pagar por visita?",
+    "respuesta": "Geely publica información de su plan prepagado. Compara precio total, servicios cubiertos, exclusiones, vigencia, sedes y condiciones de transferencia con cotizaciones individuales equivalentes.",
+    "estado": "Fuente oficial",
+    "palabras": "prepago prepagado paquetes plan mantenimiento costo",
+    "fuentes": [
+      {
+        "nombre": "Postventa · Geely Perú",
+        "url": "https://geely.pe/postventa/"
+      }
+    ]
+  },
+  {
+    "id": "aceite-motor",
+    "categoria": "Mantenimiento",
+    "pregunta": "¿Qué aceite de motor indica el pasaporte?",
+    "respuesta": "Para el motor identificado como 4G15TD, el pasaporte peruano Cityray 2025 especifica API SP SAE 0W-20. Confirma el código de motor y el pasaporte de tu unidad antes de comprar o rellenar.",
+    "estado": "Fuente oficial",
+    "palabras": "aceite viscosidad 0w20 0w-20 api sp cambio motor lubricante",
+    "fuentes": [
+      {
+        "nombre": "Aceites y líquidos · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "id": "testigo-aceite",
+    "categoria": "Mantenimiento",
+    "pregunta": "¿Qué hago si se enciende el testigo de presión de aceite?",
+    "respuesta": "Detente con seguridad, apaga el motor y consulta el manual o solicita asistencia antes de volver a arrancar. Una alerta de presión requiere comprobar su causa. Para verificar el nivel normalmente, sigue el procedimiento del manual.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "luz testigo aceite rojo presión alerta aviso tablero motor",
+    "fuentes": [
+      {
+        "nombre": "Aceites y líquidos · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "id": "nivel-aceite",
+    "categoria": "Mantenimiento",
+    "pregunta": "¿Qué hago si veo bajo el nivel de aceite antes del mantenimiento?",
+    "respuesta": "Mide siguiendo el procedimiento del manual, con el vehículo en superficie nivelada. Si queda debajo del mínimo o baja repetidamente, consulta al taller antes de seguir usando el auto. Una lectura aislada en el chat no determina consumo normal.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "nivel aceite bajo mitad varilla aceite se consume 5000 mínimo",
+    "fuentes": [
+      {
+        "nombre": "Aceites y líquidos · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "id": "refrigerante",
+    "categoria": "Mantenimiento",
+    "pregunta": "¿Qué refrigerante usa la Cityray y puedo elegirlo por el color?",
+    "respuesta": "El pasaporte peruano Cityray 2025 indica refrigerante de tipo glicol aprobado por Geely para el motor. Confirma el producto exacto por unidad. El color rosado o la etiqueta 50/50 por sí solos no acreditan compatibilidad. En el grupo se mencionó uno rosado 50/50 como experiencia particular.",
+    "estado": "Fuente oficial",
+    "palabras": "refrigerante anticongelante agua rosado rosa 50 50 coolant glicol motor",
+    "fuentes": [
+      {
+        "nombre": "Aceites y líquidos · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "id": "refrigerante-bajo",
+    "categoria": "Mantenimiento",
+    "pregunta": "¿Qué hago si el refrigerante está cerca del mínimo o sigue bajando?",
+    "respuesta": "Comprueba el nivel con el motor frío y según el manual. Si cae repetidamente o hay alerta de temperatura, pide diagnóstico. Ante sobrecalentamiento, detente en un lugar seguro y solicita asistencia. Mantén cerrado el depósito mientras el motor esté caliente.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "vaso expansión depósito nivel líquido refrigerante minimo pérdida fuga temperatura",
+    "fuentes": [
+      {
+        "nombre": "Aceites y líquidos · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=13"
+      },
+      {
+        "nombre": "Tabla de mantenimiento · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "id": "aceite-caja",
+    "categoria": "Mantenimiento",
+    "pregunta": "¿Cuándo se cambia el aceite de la caja y qué fluido figura?",
+    "respuesta": "Para el Cityray 2025, el pasaporte indica 48 meses o 90,000 km para el fluido de transmisión automática y especifica Shell Spirax High Perf HDCTF. Verifica la edición aplicable a tu unidad y solicita el servicio en taller.",
+    "estado": "Fuente oficial",
+    "palabras": "aceite caja transmisión dct 7dct 90000 90k 48 meses",
+    "fuentes": [
+      {
+        "nombre": "Tabla de mantenimiento · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=10"
+      },
+      {
+        "nombre": "Aceites y líquidos · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "id": "filtros",
+    "categoria": "Mantenimiento",
+    "pregunta": "¿Qué filtros se revisan o cambian en cada mantenimiento?",
+    "respuesta": "En el pasaporte Cityray 2025 el cambio de aceite y filtro de motor figura en cada tramo de la tabla. Para filtro de aire, cabina, combustible y bujías, revisa el renglón correspondiente y las notas sobre uso severo.",
+    "estado": "Fuente oficial",
+    "palabras": "filtro aire motor aceite cabina polen acondicionado cambios bujías",
+    "fuentes": [
+      {
+        "nombre": "Tabla de mantenimiento · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "id": "lavaparabrisas",
+    "categoria": "Mantenimiento",
+    "pregunta": "¿Dónde se rellena el líquido limpiaparabrisas?",
+    "respuesta": "Identifica en el manual el depósito con el símbolo del limpiaparabrisas antes de verter el producto. El pasaporte indica agua con dureza adecuada o una solución con el aditivo apropiado.",
+    "estado": "Fuente oficial",
+    "palabras": "líquido agua deposito limpiaparabrisas sapito tapa parabrisas",
+    "fuentes": [
+      {
+        "nombre": "Aceites y líquidos · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "id": "plumillas",
+    "categoria": "Mantenimiento",
+    "pregunta": "¿Sirve cualquier plumilla para el parabrisas?",
+    "respuesta": "El chat no confirma una medida y fijación universal. Verifica las longitudes de ambos lados, el tipo de conector y el año modelo con la pieza original o el catálogo del distribuidor.",
+    "estado": "Por confirmar",
+    "palabras": "plumilla escobilla limpiaparabrisas medida repuesto conector",
+    "fuentes": []
+  },
+  {
+    "id": "estacionado",
+    "categoria": "Mantenimiento",
+    "pregunta": "¿Qué debo revisar si dejo la Cityray en cochera varias semanas?",
+    "respuesta": "Apaga accesorios en modo estacionamiento si pueden consumir batería y revisa las instrucciones de almacenamiento del manual. Al volver, comprueba neumáticos, batería, fluidos y alertas antes de salir.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "viaje 2 semanas cochera guardado parado bateria dejar estacionado",
+    "fuentes": []
+  },
+  {
+    "id": "octanaje",
     "categoria": "Motor y combustible",
-    "pregunta": "¿Qué refrigerante utilizan los propietarios?",
-    "respuesta": "Se menciona un refrigerante rosado 50/50 de forma anecdótica. No se establece la especificación oficial; no elegir por color únicamente.",
-    "estado": "Experiencia comunitaria; no validación oficial"
+    "pregunta": "¿Qué octanaje de gasolina debe usar mi Cityray?",
+    "respuesta": "En el chat se menciona gasolina premium, pero esa preferencia no confirma el octanaje de tu versión. Revisa la etiqueta de combustible y el manual de tu unidad antes de elegir.",
+    "estado": "Por confirmar",
+    "palabras": "octanaje gasolina premium regular 95 97 98 gasohol grifo que echar",
+    "fuentes": []
   },
   {
+    "id": "precio-combustible",
+    "categoria": "Motor y combustible",
+    "pregunta": "¿Dónde comparo precios de gasolina, GLP o GNV en Perú?",
+    "respuesta": "Usa Facilito de Osinergmin para consultar grifos formales y precios publicados. Filtra por ubicación y combustible. Verifica el precio exhibido al llegar.",
+    "estado": "Fuente oficial",
+    "palabras": "grifo callao lima precio premium regular gasolina glp gnv combustible barato galón",
+    "fuentes": [
+      {
+        "nombre": "Facilito · Osinergmin",
+        "url": "https://www.gob.pe/74618-aplicativo-facilito"
+      }
+    ]
+  },
+  {
+    "id": "tanque",
+    "categoria": "Motor y combustible",
+    "pregunta": "¿Cuántos litros tiene el tanque de gasolina?",
+    "respuesta": "La ficha peruana indica 51 litros en las tres versiones. Esa capacidad se refiere al tanque de gasolina de la ficha, independientemente de un equipo GLP añadido.",
+    "estado": "Fuente oficial",
+    "palabras": "tanque capacidad litros gasolina galones 51",
+    "fuentes": [
+      {
+        "nombre": "Ficha técnica · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "consumo",
+    "categoria": "Motor y combustible",
+    "pregunta": "¿Cuánto consume la Cityray y cómo mido el rendimiento real?",
+    "respuesta": "La autonomía del tablero es una estimación. Para comparar, registra kilómetros y litros repostados entre llenados equivalentes durante varios ciclos. Anota ruta, carga y tráfico. Si tienes dos combustibles, registra el uso de ambos.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "consumo rendimiento autonomía km galon litro llena eco sport gasolina trip",
+    "fuentes": []
+  },
+  {
+    "id": "medidor-combustible",
+    "categoria": "Motor y combustible",
+    "pregunta": "¿Qué hago si el marcador de gasolina no sube al repostar?",
+    "respuesta": "Hay reportes de recargas que no se reflejan en el tablero y de una falla desde la entrega. Registra cuánto repostaste, qué mostraba el indicador y si el patrón se repite. Solicita diagnóstico. Las conversaciones no confirman una causa común.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "medidor tanque indicador marcador gasolina no sube autonomía kilómetros aforador",
+    "fuentes": [
+      {
+        "nombre": "Postventa · Geely Perú",
+        "url": "https://geely.pe/postventa/"
+      }
+    ]
+  },
+  {
+    "id": "modos-conduccion",
+    "categoria": "Motor y combustible",
+    "pregunta": "¿Qué modos de manejo tiene la Cityray?",
+    "respuesta": "La ficha peruana indica Economy, Sport, Comfort e Intelligent para las tres versiones. Consulta las indicaciones del manual de la unidad para seleccionarlos y conocer su efecto.",
+    "estado": "Fuente oficial",
+    "palabras": "eco economy sport comfort inteligente modos conducción cambios",
+    "fuentes": [
+      {
+        "nombre": "Ficha técnica · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "convertir-glp-gnv",
+    "categoria": "GLP y GNV",
+    "pregunta": "¿Dónde puedo convertir mi Cityray a GLP o GNV?",
+    "respuesta": "Sutran indica que la conversión debe hacerse en un taller autorizado. Consulta la compatibilidad de tu motor y pide por escrito el equipo propuesto, certificación, trámites, mantenimiento y cobertura. Confirma la autorización del taller en el registro del MTC.",
+    "estado": "Fuente oficial",
+    "palabras": "conversión gnv glp dual combustible instalación taller autorizado mtc concesionaria precio",
+    "fuentes": [
+      {
+        "nombre": "Talleres autorizados · Sutran",
+        "url": "https://www.gob.pe/institucion/sutran/noticias/1187091-quieres-cambiar-tu-vehiculo-a-gnv-o-glp-aqui-te-decimos-donde-hacerlo"
+      },
+      {
+        "nombre": "Directorio de talleres GLP · MTC",
+        "url": "https://portal.mtc.gob.pe/reportedgtt/form/frmTallerGLP.aspx"
+      }
+    ]
+  },
+  {
+    "id": "ahorro-glp",
+    "categoria": "GLP y GNV",
+    "pregunta": "¿Cuánto cuesta convertir a GLP y cuándo recupero la inversión?",
+    "respuesta": "Los montos y ahorros del grupo varían por instalación y recorrido. Compara cotizaciones completas. Estima el ahorro mensual con tu consumo medido, precios locales y costos del equipo, certificaciones y servicios. Divide la inversión por el ahorro mensual si es positivo.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "glp gnv ahorro ahorrar inversión rentabilidad kit instalación costo 5700",
+    "fuentes": [
+      {
+        "nombre": "Facilito · Osinergmin",
+        "url": "https://www.gob.pe/74618-aplicativo-facilito"
+      }
+    ]
+  },
+  {
+    "id": "garantia-glp",
+    "categoria": "GLP y GNV",
+    "pregunta": "¿Qué pasa con la garantía del motor si convierto a GLP o GNV?",
+    "respuesta": "El pasaporte Cityray 2025 indica 36 meses o 100,000 km para el motor de unidades nuevas convertidas por Motor Mundo S.A.C., lo que ocurra primero. Para otros instaladores o condiciones, pide a Geely la cobertura exacta por escrito.",
+    "estado": "Fuente oficial",
+    "palabras": "glp gnv pierde garantía motor motormundo conversión externa concesionario",
+    "fuentes": [
+      {
+        "nombre": "Exclusiones de garantía · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "servicio-glp",
+    "categoria": "GLP y GNV",
+    "pregunta": "¿La calibración de GLP a los 7,500 km es el primer mantenimiento?",
+    "respuesta": "En el chat se distingue la visita de calibración alrededor de 7,500 km del servicio del kit, mencionado a 20,000 km en un caso. Confirma plazos, costo y qué visitas cubre tu contrato con el instalador. El auto mantiene su propio plan de servicio.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "glp calibración activación 7500 7.5k 20000 20k gratuito revisión",
+    "fuentes": [
+      {
+        "nombre": "Talleres autorizados · Sutran",
+        "url": "https://www.gob.pe/institucion/sutran/noticias/1187091-quieres-cambiar-tu-vehiculo-a-gnv-o-glp-aqui-te-decimos-donde-hacerlo"
+      }
+    ]
+  },
+  {
+    "id": "glp-tanque",
+    "categoria": "GLP y GNV",
+    "pregunta": "¿Qué significan las luces del indicador de GLP y cuándo recargo?",
+    "respuesta": "Depende del conmutador y de cómo fue instalado. Pide al instalador que te muestre el indicador, la conmutación a gasolina y el procedimiento de carga. Un número de luces del chat no equivale a una cantidad universal de litros.",
+    "estado": "Por confirmar",
+    "palabras": "glp gas tanque capacidad indicadores reserva conmutador puntos autonomía",
+    "fuentes": [
+      {
+        "nombre": "Talleres autorizados · Sutran",
+        "url": "https://www.gob.pe/institucion/sutran/noticias/1187091-quieres-cambiar-tu-vehiculo-a-gnv-o-glp-aqui-te-decimos-donde-hacerlo"
+      }
+    ]
+  },
+  {
+    "id": "registrar-glp",
+    "categoria": "GLP y GNV",
+    "pregunta": "¿Debo actualizar la tarjeta del vehículo después de una conversión?",
+    "respuesta": "El cambio del combustible figura entre los cambios registrales que tramita Sunarp. Solicita los certificados al taller autorizado y verifica con Sunarp los requisitos correspondientes a tu conversión.",
+    "estado": "Fuente oficial",
+    "palabras": "certificado glp gnv cambio combustible tarjeta propiedad sunarp motor",
+    "fuentes": [
+      {
+        "nombre": "Talleres autorizados · Sutran",
+        "url": "https://www.gob.pe/institucion/sutran/noticias/1187091-quieres-cambiar-tu-vehiculo-a-gnv-o-glp-aqui-te-decimos-donde-hacerlo"
+      },
+      {
+        "nombre": "Cambios de características · Sunarp",
+        "url": "https://www.gob.pe/institucion/sunarp/pages/344-solicitar-cambio-de-caracteristicas-vehiculares"
+      }
+    ]
+  },
+  {
+    "id": "presion-neumaticos",
+    "categoria": "Neumáticos y frenos",
+    "pregunta": "¿Qué presión de llantas debe usar la Cityray?",
+    "respuesta": "En el chat aparecen 30 a 35 PSI, incluidos 33 y 35. Usa la etiqueta de tu vehículo como referencia para las ruedas en frío, considerando la carga. El valor del grupo no reemplaza la etiqueta.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "psi presión inflar aire cauchos llantas neumáticos ciudad frío cuatro",
+    "fuentes": []
+  },
+  {
+    "id": "medidas-llantas",
+    "categoria": "Neumáticos y frenos",
+    "pregunta": "¿Qué medidas de llantas vienen según la versión?",
+    "respuesta": "La ficha lista 225/55 R18 en Comfort y Exclusive y 235/45 R19 en Signature. Confirma la medida y las especificaciones de carga y velocidad para tu unidad al comprar repuestos.",
+    "estado": "Fuente oficial",
+    "palabras": "aro llanta neumático 18 19 225 235 55 45 medidas perfil",
+    "fuentes": [
+      {
+        "nombre": "Ficha técnica · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "cambio-aro",
+    "categoria": "Neumáticos y frenos",
+    "pregunta": "¿Puedo bajar de aro 19 a 18 o cambiar el perfil?",
+    "respuesta": "El chat registra interés en ese cambio, sin homologación para Signature. Antes de comprar, pide a Geely una medida aprobada y confirma espacio para frenos, ancho, desplazamiento del aro, diámetro total y compatibilidad con TPMS.",
+    "estado": "Por confirmar",
+    "palabras": "aro 18 19 subir perfil peralte bajar cambio offset llantas at perfil alto",
+    "fuentes": [
+      {
+        "nombre": "Ficha técnica · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "ver-tpms",
+    "categoria": "Neumáticos y frenos",
+    "pregunta": "¿Dónde se ve la presión de las llantas en el tablero?",
+    "respuesta": "La ficha lista TPMS en las tres versiones. Algunos miembros accedieron a la pantalla de presión con el botón de la palanca de direccionales. Verifica los controles del manual y usa un manómetro si hay alerta o lectura ausente.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "tpms psi tablero cluster presión llantas palanca testigo sensor aire",
+    "fuentes": [
+      {
+        "nombre": "Ficha técnica · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "alerta-tpms",
+    "categoria": "Neumáticos y frenos",
+    "pregunta": "¿Qué hago si sale una alerta de presión o falta la lectura de una rueda?",
+    "respuesta": "Revisa en un lugar seguro el estado físico y la presión en frío. Si hay pérdida rápida o una llanta dañada, solicita asistencia. Si la presión es correcta y persiste el aviso, pide que revisen el sensor y su registro.",
+    "estado": "Por confirmar",
+    "palabras": "tpms alerta sensor pinchazo llanta rueda presión luz warning",
+    "fuentes": [
+      {
+        "nombre": "Ficha técnica · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "freno-hundido",
+    "categoria": "Neumáticos y frenos",
+    "pregunta": "¿Qué hago si el pedal de freno se hunde o siento que el auto pierde frenado?",
+    "respuesta": "Detente en un lugar seguro y solicita asistencia o remolque. Hay reportes del grupo con síntomas similares, pero falta un diagnóstico verificable. Pide una revisión formal de frenos y consulta por campañas de la unidad.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "freno hunde fondo pedal derrapa frenar patina frenado peligro falla pierde frenado",
+    "fuentes": [
+      {
+        "nombre": "Postventa · Geely Perú",
+        "url": "https://geely.pe/postventa/"
+      },
+      {
+        "nombre": "Alertas de consumo · Indecopi",
+        "url": "https://consumidor.gob.pe/2026/09/04/portal-alertas-consumo-indecopi/"
+      }
+    ]
+  },
+  {
+    "id": "campanas",
+    "categoria": "Neumáticos y frenos",
+    "pregunta": "¿Cómo verifico si existe una campaña de revisión para mi Cityray?",
+    "respuesta": "Las menciones del chat sobre actualizaciones o defectos de fábrica no acreditan una campaña general. Consulta el portal de alertas de Indecopi y pide al concesionario que confirme por VIN si hay acciones pendientes.",
+    "estado": "Por confirmar",
+    "palabras": "recall llamado campaña frenos defecto fabrica actualización vin chasis indecopi",
+    "fuentes": [
+      {
+        "nombre": "Alertas de consumo · Indecopi",
+        "url": "https://consumidor.gob.pe/2026/09/04/portal-alertas-consumo-indecopi/"
+      },
+      {
+        "nombre": "Postventa · Geely Perú",
+        "url": "https://geely.pe/postventa/"
+      }
+    ]
+  },
+  {
+    "id": "pastillas",
+    "categoria": "Neumáticos y frenos",
+    "pregunta": "¿Cuándo cambio pastillas de freno y cómo confirmo el repuesto?",
+    "respuesta": "El plan de Geely indica inspeccionar discos y pastillas durante el servicio. Pide que midan el desgaste y te indiquen la referencia compatible con tu VIN. Si hay pérdida de frenado, inmoviliza el vehículo y solicita asistencia.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "pastilla balata disco chillido freno repuesto cambio medidas garantia precio",
+    "fuentes": [
+      {
+        "nombre": "Tabla de mantenimiento · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=10"
+      },
+      {
+        "nombre": "Garantía · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "liquido-frenos",
+    "categoria": "Neumáticos y frenos",
+    "pregunta": "¿Qué líquido de frenos especifica Geely para la Cityray?",
+    "respuesta": "El pasaporte peruano Cityray 2025 indica DOT 4. Si baja el nivel o aparece una alerta, solicita una inspección del sistema.",
+    "estado": "Fuente oficial",
+    "palabras": "liquido freno dot4 mantenimiento frenos nivel",
+    "fuentes": [
+      {
+        "nombre": "Tabla de mantenimiento · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=10"
+      },
+      {
+        "nombre": "Aceites y líquidos · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "id": "bateria-arranque",
+    "categoria": "Fallas y conducción",
+    "pregunta": "¿Qué hago si enciende el tablero pero la Cityray no arranca?",
+    "respuesta": "El grupo reportó este síntoma en casos de batería baja, sin una causa única. Registra qué aviso aparece y consulta asistencia para comprobar la batería de 12 V, el sistema de carga y posibles consumos de accesorios.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "batería bateria 12v no prende no arranca tablero encendido descargar arrancador",
+    "fuentes": [
+      {
+        "nombre": "Postventa · Geely Perú",
+        "url": "https://geely.pe/postventa/"
+      }
+    ]
+  },
+  {
+    "id": "start-stop",
+    "categoria": "Fallas y conducción",
+    "pregunta": "¿Cómo distingo Start/Stop de un apagado inesperado?",
+    "respuesta": "Consulta en el manual la disponibilidad de Start/Stop y cómo se indica en el tablero. Si el motor se apaga fuera de esas condiciones, tarda en responder o aparecen alertas, pide diagnóstico. Si se apaga en marcha, detente con seguridad y solicita asistencia.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "start stop startstop se apaga al frenar modo eco semáforo auto stop",
+    "fuentes": [
+      {
+        "nombre": "Red de atención · Geely Perú",
+        "url": "https://geely.pe/red-de-atencion/"
+      }
+    ]
+  },
+  {
+    "id": "apagado-marcha",
+    "categoria": "Fallas y conducción",
+    "pregunta": "¿Qué hago si el motor se apaga inesperadamente durante el manejo?",
+    "respuesta": "Si el motor se apaga en marcha o no responde al reinicio, detente en un lugar seguro y solicita asistencia. Reporta cuándo ocurrió y qué avisos mostró. La función Start/Stop prevista por el fabricante es una condición distinta, descrita en el manual.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "se apaga motor marcha aceleró freno se detiene no arranca start stop",
+    "fuentes": [
+      {
+        "nombre": "Postventa · Geely Perú",
+        "url": "https://geely.pe/postventa/"
+      }
+    ]
+  },
+  {
+    "id": "arranque-remoto",
+    "categoria": "Fallas y conducción",
+    "pregunta": "¿Cómo paso del arranque remoto a conducir?",
+    "respuesta": "El chat pregunta por el paso de arranque remoto a marcha, sin una secuencia confirmada para todas las versiones. Consulta el procedimiento del manual o pide al concesionario que lo demuestre con la llave de tu unidad.",
+    "estado": "Por confirmar",
+    "palabras": "llave mando arranque remoto prender distancia start stop entrar apagar apagado encendido distancia",
+    "fuentes": []
+  },
+  {
+    "id": "pila-llave",
+    "categoria": "Fallas y conducción",
+    "pregunta": "¿Qué pila usa la llave y qué hago si pierde alcance?",
+    "respuesta": "Verifica el código de la pila original o el manual del mando. Si el fallo continúa después del cambio, prueba con la segunda llave y solicita diagnóstico. Compra fundas que permitan accionar los botones y acceder a la llave mecánica según el diseño.",
+    "estado": "Por confirmar",
+    "palabras": "pila control llave mando batería botón funda alcance keyless",
+    "fuentes": []
+  },
+  {
+    "id": "llave-adentro",
+    "categoria": "Fallas y conducción",
+    "pregunta": "¿Qué hago si dejé la llave adentro y el auto se cerró?",
+    "respuesta": "Usa el duplicado o solicita asistencia del seguro, de Geely o de un cerrajero autorizado. Si hay una persona en riesgo inmediato, llama a emergencias.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "llave quedó dentro cierre llave encerrada abrir asistencia cerrajero",
+    "fuentes": []
+  },
+  {
+    "id": "lunas-invertidas",
+    "categoria": "Fallas y conducción",
+    "pregunta": "¿Qué hago si el mando de la ventana sube o baja al revés?",
+    "respuesta": "Se reportó accionamiento invertido sin diagnóstico confirmado. Registra qué puerta y qué interruptor fallan, y pide revisar mando, programación y mecanismo. Mantén libre el recorrido del vidrio durante la comprobación.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "ventanas lunas invertidas sube baja antipinzamiento elevalunas",
+    "fuentes": [
+      {
+        "nombre": "Postventa · Geely Perú",
+        "url": "https://geely.pe/postventa/"
+      }
+    ]
+  },
+  {
+    "id": "ruido-suspension",
+    "categoria": "Fallas y conducción",
+    "pregunta": "¿Es normal un ruido de aire o golpe al pasar un rompemuelle?",
+    "respuesta": "Algunos propietarios describieron un sonido al pasar desniveles pronunciados. El chat no identifica su origen. Si se repite o hay vibración, desvío o pérdida de control, solicita revisión de suspensión, neumáticos y frenos.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "ruido rompe muelle bache suspensión aire desinfla golpe vibración tren delantero",
+    "fuentes": [
+      {
+        "nombre": "Postventa · Geely Perú",
+        "url": "https://geely.pe/postventa/"
+      }
+    ]
+  },
+  {
+    "id": "marcha-atras-pendiente",
+    "categoria": "Fallas y conducción",
+    "pregunta": "¿Qué hago si el auto tironea o le cuesta retroceder en una pendiente?",
+    "respuesta": "El chat describe casos en cocheras inclinadas. Pide al taller que compruebe el comportamiento de la unidad y las ayudas activas. Evita mantener el auto detenido en la pendiente con el acelerador.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "retroceso reversa pendiente cochera subida se aguanta caja tirón",
+    "fuentes": [
+      {
+        "nombre": "Postventa · Geely Perú",
+        "url": "https://geely.pe/postventa/"
+      }
+    ]
+  },
+  {
+    "id": "bajadas",
+    "categoria": "Fallas y conducción",
+    "pregunta": "¿Qué ayudas tiene para pendientes y descensos?",
+    "respuesta": "La ficha incluye asistencia de arranque en pendiente, control de descenso y AutoHold. Consulta en el manual las condiciones de uso. En descensos prolongados, conduce a velocidad apropiada y utiliza la técnica indicada para la transmisión.",
+    "estado": "Fuente oficial",
+    "palabras": "pendiente sierra bajar descenso hdc hac autohold puro freno bajar carretera",
+    "fuentes": [
+      {
+        "nombre": "Ficha técnica · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "adas",
+    "categoria": "Fallas y conducción",
+    "pregunta": "¿Qué versiones traen las principales asistencias ADAS?",
+    "respuesta": "La ficha indica ACC, frenado automático de emergencia, asistencia de carril y detección de punto ciego en Exclusive y Signature. Comfort figura con control crucero convencional. Confirma equipamiento y límites operativos por unidad.",
+    "estado": "Fuente oficial",
+    "palabras": "adas acc aeb lka ldw elka hwa punto ciego crucero carril frenado automático cámara",
+    "fuentes": [
+      {
+        "nombre": "Ficha técnica · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "crucero-rompemuelles",
+    "categoria": "Fallas y conducción",
+    "pregunta": "¿El control crucero frena por sí solo ante un rompemuelle o bache?",
+    "respuesta": "La ficha enumera asistencias de velocidad y seguimiento, pero no acredita detección de rompemuelles o baches. Mantén el control del vehículo y reduce tú la velocidad ante el desnivel.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "crucero acc bache rompemuelle rompe muelle frena solito aceleración carretera",
+    "fuentes": [
+      {
+        "nombre": "Ficha técnica · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "sensores-estacionamiento",
+    "categoria": "Fallas y conducción",
+    "pregunta": "¿Qué versiones tienen cámara 540° y sensores traseros?",
+    "respuesta": "La ficha peruana los indica en Exclusive y Signature. Si una alerta no suena o la imagen falla, verifica los ajustes en el menú y pide revisar cualquier anomalía antes de depender de la función.",
+    "estado": "Fuente oficial",
+    "palabras": "cámara 540 sensores traseros sonido estacionamiento retroceso aparcar",
+    "fuentes": [
+      {
+        "nombre": "Ficha técnica · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "luces",
+    "categoria": "Fallas y conducción",
+    "pregunta": "¿Cómo verifico los faros y la luz trasera de niebla?",
+    "respuesta": "Identifica el equipamiento y los símbolos en el manual de tu unidad. Comprueba las luces exteriormente con el vehículo detenido. Si los faros iluminan poco, pide que revisen funcionamiento y alineación.",
+    "estado": "Por confirmar",
+    "palabras": "luz luces trasera neblinero niebla faros luz corta alta alumbran automático",
+    "fuentes": [
+      {
+        "nombre": "Ficha técnica · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "rutear",
+    "categoria": "Fallas y conducción",
+    "pregunta": "¿Qué reviso antes de viajar por carretera o a la sierra?",
+    "respuesta": "Revisa presión en frío según carga, fluidos, luces, frenos, equipo de emergencia y documentos. Confirma estado de la ruta y combustible disponible poco antes de salir. Si detectas un problema de seguridad, resuélvelo antes de viajar.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "viaje carretera sierra cajamarca ruta neumáticos ripio herramientas equipar",
+    "fuentes": []
+  },
+  {
+    "id": "dashcam",
     "categoria": "Accesorios y detailing",
-    "pregunta": "¿El undercoating incluye zincado?",
-    "respuesta": "Un integrante distingue entre cotizaciones de undercoating y zincado. No se confirma que ambos estén incluidos. Solicitar alcance detallado.",
-    "estado": "Experiencia comunitaria; no validación oficial"
+    "pregunta": "¿Puedo instalar una dashcam sin afectar la garantía?",
+    "respuesta": "El grupo menciona conexiones al puerto de accesorios y a la caja de fusibles. Pide a Geely el alcance de la garantía para el método propuesto antes de modificar el cableado. Si usas modo estacionamiento, consulta cómo protege la batería.",
+    "estado": "Por confirmar",
+    "palabras": "dashcam dash cam cámara estacionamiento fusibles bateria cable hardwire garantía",
+    "fuentes": [
+      {
+        "nombre": "Exclusiones de garantía · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "protector-motor",
+    "categoria": "Accesorios y detailing",
+    "pregunta": "¿Conviene cambiar el protector de motor por uno metálico?",
+    "respuesta": "El chat recoge experiencias de instalación, sin validar un diseño estándar. Verifica anclajes, acceso al servicio, despeje y aprobación para tu unidad antes de modificar el vehículo.",
+    "estado": "Por confirmar",
+    "palabras": "cubre motor protector metal cubremotor plancha cárter bajo carro",
+    "fuentes": [
+      {
+        "nombre": "Exclusiones de garantía · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "undercoating",
+    "categoria": "Accesorios y detailing",
+    "pregunta": "¿El undercoating incluye zincado o desmontaje?",
+    "respuesta": "El grupo recibió cotizaciones con alcances distintos. Pide que detallen productos, preparación, desmontaje, zonas a proteger, exclusiones y garantía. El zincado puede cotizarse por separado.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "undercoating zincado antifondo anticorrosivo bajos tratamiento escape desmontaje",
+    "fuentes": []
+  },
+  {
+    "id": "ppf-ceramico",
+    "categoria": "Accesorios y detailing",
+    "pregunta": "¿Qué diferencia hay entre PPF y un tratamiento cerámico?",
+    "respuesta": "El PPF es una película física para la superficie que cubre. El cerámico es un recubrimiento de protección y facilita el lavado. Pide el alcance exacto, incluida la superficie y la garantía de la instalación.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "ppf film vinilo cerámico coating detailing lámina interiores piano",
+    "fuentes": []
+  },
+  {
+    "id": "tapetes",
+    "categoria": "Accesorios y detailing",
+    "pregunta": "¿Qué revisar al comprar pisos 8D o una bandeja de maletera?",
+    "respuesta": "Los propietarios comentan compras locales e importadas. Verifica el patrón del año y versión, anclajes, ajuste y política de devolución. En el piso del conductor, comprueba que la alfombra quede fija y libre de los pedales.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "pisos 8d tapetes alfombras temu aliexpress bandeja protector maletera",
+    "fuentes": []
+  },
+  {
+    "id": "fundas-asiento",
+    "categoria": "Accesorios y detailing",
+    "pregunta": "¿Qué fundas de asiento puedo usar en la Cityray?",
+    "respuesta": "Verifica que sean compatibles con la forma del asiento y los airbags laterales. Pide respaldo de compatibilidad del fabricante o concesionario para la funda y tu versión.",
+    "estado": "Por confirmar",
+    "palabras": "forros fundas asiento protector ecocuero airbag",
+    "fuentes": []
+  },
+  {
+    "id": "luz-interior",
+    "categoria": "Accesorios y detailing",
+    "pregunta": "¿Puedo mejorar la iluminación de los asientos traseros o la maletera?",
+    "respuesta": "En el chat se buscan luces auxiliares. Comprueba el funcionamiento de la iluminación original y la compatibilidad del accesorio. Antes de cambiar el cableado, consulta a la red de servicio.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "foco luz trasera asientos maletera interior led iluminación puerta logo geely",
+    "fuentes": [
+      {
+        "nombre": "Red de atención · Geely Perú",
+        "url": "https://geely.pe/red-de-atencion/"
+      }
+    ]
+  },
+  {
+    "id": "cobertor-maletero",
+    "categoria": "Accesorios y detailing",
+    "pregunta": "¿La Cityray viene con cobertor de maletera?",
+    "respuesta": "En el chat hubo propietarios que no lo recibieron. Verifica en tu cotización y acta de entrega si figura como equipamiento, promoción o accesorio ofrecido.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "cobertor manta tapa bandeja cubremaletero entregaron maletera",
+    "fuentes": []
+  },
+  {
+    "id": "detailing-lavado",
+    "categoria": "Accesorios y detailing",
+    "pregunta": "¿Qué debo pedir en un lavado o limpieza de motor?",
+    "respuesta": "Consulta el método, qué zonas protegerán y si el servicio incluye interior. Sigue las indicaciones del fabricante para la limpieza del vano motor. Para polvo exterior, pide un método con lubricación que reduzca el riesgo de rayar la pintura.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "carwash lavado motor salón limpieza polvo microfibra detailing",
+    "fuentes": []
+  },
+  {
+    "id": "retoque-pintura",
+    "categoria": "Accesorios y detailing",
+    "pregunta": "¿Cómo compro pintura para retocar un raspón?",
+    "respuesta": "Solicita a la marca el código de pintura de tu unidad y comprueba si hay dos colores en carrocería y techo. Pide una evaluación si el daño llega a metal o si el golpe afecta el ajuste de una pieza.",
+    "estado": "Por confirmar",
+    "palabras": "pintura código retoque spray rayón raspón arañón aros color",
+    "fuentes": []
+  },
+  {
+    "id": "guardabarros",
+    "categoria": "Accesorios y detailing",
+    "pregunta": "¿Las salpicaderas ayudan a mantener limpias las puertas?",
+    "respuesta": "Pueden reducir parte de la salpicadura, según su tamaño y posición. El chat no aporta una medición para la Cityray. Comprueba el anclaje y el espacio para la rueda antes de instalar.",
+    "estado": "Por confirmar",
+    "palabras": "guardafango guardabarros salpicadera estribos lodo moldura puertas barro",
+    "fuentes": []
+  },
+  {
+    "id": "carga-techo",
+    "categoria": "Accesorios y detailing",
+    "pregunta": "¿Qué reviso antes de instalar un baúl o barras de techo?",
+    "respuesta": "Comprueba el límite de carga de techo del manual y el de los soportes. Considera el peso del equipo y mide la altura total para cocheras. Pide que verifiquen el montaje para los rieles de tu unidad.",
+    "estado": "Por confirmar",
+    "palabras": "baúl techo barras rieles portaequipaje peso carga altura estacionamiento caja",
+    "fuentes": [
+      {
+        "nombre": "Ficha técnica · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "gps-alarma",
+    "categoria": "Accesorios y detailing",
+    "pregunta": "¿Trae alarma y qué debo revisar antes de instalar un rastreador?",
+    "respuesta": "La ficha lista bloqueo automático al salir. Pide al vendedor que demuestre las funciones antirrobo de tu unidad. Si el seguro exige GPS, verifica los equipos aceptados y consulta la cobertura de garantía antes de tocar el cableado.",
+    "estado": "Por confirmar",
+    "palabras": "gps tracker rastreador alarma inmovilizador antirrobo keyless cierre seguro",
+    "fuentes": [
+      {
+        "nombre": "Ficha técnica · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/10/FT_Cityray_compressed.pdf#page=2"
+      },
+      {
+        "nombre": "Exclusiones de garantía · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "garantia-plazo",
+    "categoria": "Garantías y seguros",
+    "pregunta": "¿Cuánto dura la garantía de la Cityray?",
+    "respuesta": "Para uso no comercial, el pasaporte Cityray 2025 lista 60 meses o 150,000 km para motor y transmisión y 48 meses o 100,000 km para los componentes de cobertura general indicados en su tabla. Rige el primer límite alcanzado. Hay coberturas distintas según pieza y uso.",
+    "estado": "Fuente oficial",
+    "palabras": "garantía años 5 150000 100000 4 48 meses motor transmisión falla fábrica",
+    "fuentes": [
+      {
+        "nombre": "Garantía · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "reclamo-garantia",
+    "categoria": "Garantías y seguros",
+    "pregunta": "¿Cómo documento una falla para solicitar garantía?",
+    "respuesta": "Anota fecha, kilometraje, síntomas y condiciones. Lleva factura y registros de mantenimiento al taller autorizado. Pide una orden con los síntomas, el diagnóstico y la respuesta de cobertura por escrito.",
+    "estado": "Fuente oficial",
+    "palabras": "falla reclamo garantía diagnóstico orden servicio revisión postventa reparación",
+    "fuentes": [
+      {
+        "nombre": "Garantía · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf#page=4"
+      },
+      {
+        "nombre": "Postventa · Geely Perú",
+        "url": "https://geely.pe/postventa/"
+      }
+    ]
+  },
+  {
+    "id": "repuestos-garantia",
+    "categoria": "Garantías y seguros",
+    "pregunta": "¿Qué cubre la garantía de un repuesto instalado en la red Geely?",
+    "respuesta": "El pasaporte Cityray 2025 distingue piezas compradas e instaladas y piezas reemplazadas bajo garantía. Revisa el caso y pieza concretos en el documento, y conserva factura y orden de trabajo.",
+    "estado": "Fuente oficial",
+    "palabras": "repuesto original garantía reparación taller pieza pastilla discos pieza",
+    "fuentes": [
+      {
+        "nombre": "Pasaporte Cityray · Geely Perú",
+        "url": "https://geely.pe/wp-content/uploads/2026/01/Libro-de-Garantia-Cityray-2025-1_compressed.pdf"
+      }
+    ]
+  },
+  {
+    "id": "seguro-vehicular",
+    "categoria": "Garantías y seguros",
+    "pregunta": "¿Qué comparo al elegir seguro vehicular?",
+    "respuesta": "Compara suma asegurada, deducibles mínimos, responsabilidad civil, robo, talleres, asistencia, exclusiones, uso del vehículo y requisitos de GPS. El nombre comercial todo riesgo no define por sí solo las coberturas.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "seguro todo riesgo prima deducible valor asegurado mapfre rimac pacifico la positiva auxilio",
+    "fuentes": []
+  },
+  {
+    "id": "seguro-choque",
+    "categoria": "Garantías y seguros",
+    "pregunta": "¿Conviene activar el seguro por un choque o raspón?",
+    "respuesta": "Revisa primero los plazos de aviso y los documentos que exige la póliza. Pide el costo de reparación y compáralo con el deducible y los efectos contractuales. Si hay terceros o lesiones, atiende la emergencia y sigue el proceso de reporte de la aseguradora.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "choque siniestro rayón deducible parte denuncia seguro prima activar particulares",
+    "fuentes": []
+  },
+  {
+    "id": "soat",
+    "categoria": "Garantías y seguros",
+    "pregunta": "¿Cómo consulto mi SOAT y qué cubre?",
+    "respuesta": "La SBS ofrece el reporte de SOAT, CAT y seguro vehicular. El SOAT cubre lesiones o fallecimiento de ocupantes y terceros en un accidente de tránsito, conforme a sus reglas. Los daños al auto dependen de la póliza vehicular.",
+    "estado": "Fuente oficial",
+    "palabras": "soat cat seguro obligatorio certificado ver vigencia consultar placa accidente",
+    "fuentes": [
+      {
+        "nombre": "Coberturas del SOAT · SBS",
+        "url": "https://www.sbs.gob.pe/usuarios/aprende-con-la-sbs/seguros-obligatorios-de-accidentes-de-transito_"
+      },
+      {
+        "nombre": "Reporte SOAT y seguro vehicular · SBS",
+        "url": "https://servicios.sbs.gob.pe/reportesoat/PreguntasFrecuentes"
+      }
+    ]
+  },
+  {
+    "id": "permiso-lunas",
+    "categoria": "Trámites en Perú",
+    "pregunta": "¿Cómo se tramita el permiso de lunas oscurecidas?",
+    "respuesta": "Solicítalo en la Dirección de Tránsito de la PNP según el procedimiento oficial. Revisa requisitos, pago y peritajes vigentes para tu región. La autorización corresponde al vehículo.",
+    "estado": "Fuente oficial",
+    "palabras": "polarizado lunas negras oscuras permiso trámite cita pnp peritaje porcentaje precio",
+    "fuentes": [
+      {
+        "nombre": "Permiso de lunas · Mininter",
+        "url": "https://www.gob.pe/es/459-obtener-permiso-de-lunas-oscurecidas-o-polarizadas"
+      }
+    ]
+  },
+  {
+    "id": "control-solar",
+    "categoria": "Trámites en Perú",
+    "pregunta": "¿Puedo instalar una lámina de control solar en el parabrisas?",
+    "respuesta": "La guía de Mininter para el peritaje indica restricciones a polarizados y láminas en el parabrisas y describe la excepción aplicable al tapasol. Consulta a la autoridad antes de comprar una lámina para esa superficie.",
+    "estado": "Fuente oficial",
+    "palabras": "polarizado parabrisas lámina seguridad mica control solar 5 por ciento transparente",
+    "fuentes": [
+      {
+        "nombre": "Permiso de lunas · Mininter",
+        "url": "https://www.gob.pe/es/459-obtener-permiso-de-lunas-oscurecidas-o-polarizadas"
+      }
+    ]
+  },
+  {
+    "id": "polarizado-concesionario",
+    "categoria": "Trámites en Perú",
+    "pregunta": "¿Cómo verifico el polarizado que me ofreció el concesionario?",
+    "respuesta": "Pide marca, ficha del material, transmisión de luz y alcance de la instalación. Consulta qué piezas tocarán y quién responde si falla una luna eléctrica. Confirma los requisitos de peritaje con la PNP.",
+    "estado": "Experiencia comunitaria",
+    "palabras": "polarizado de cortesía desmontar lunas tintado calor cerámico uv oscuridad",
+    "fuentes": [
+      {
+        "nombre": "Permiso de lunas · Mininter",
+        "url": "https://www.gob.pe/es/459-obtener-permiso-de-lunas-oscurecidas-o-polarizadas"
+      }
+    ]
+  },
+  {
+    "id": "bitono",
+    "categoria": "Trámites en Perú",
+    "pregunta": "¿Qué hago si el techo es bitono y la tarjeta registra un solo color?",
+    "respuesta": "Consulta al concesionario y a Sunarp cómo corresponde registrar los colores de tu unidad. Si la partida tiene un dato erróneo o requiere actualización, revisa el trámite de cambio de características. Confirma con la PNP si corresponde actualizar el permiso de lunas.",
+    "estado": "Fuente oficial",
+    "palabras": "bitono bicolor techo negro tarjeta color único propiedad sunarp lunas",
+    "fuentes": [
+      {
+        "nombre": "Cambios de características · Sunarp",
+        "url": "https://www.gob.pe/institucion/sunarp/pages/344-solicitar-cambio-de-caracteristicas-vehiculares"
+      },
+      {
+        "nombre": "Permiso de lunas · Mininter",
+        "url": "https://www.gob.pe/es/459-obtener-permiso-de-lunas-oscurecidas-o-polarizadas"
+      }
+    ]
+  },
+  {
+    "id": "revision-tecnica",
+    "categoria": "Trámites en Perú",
+    "pregunta": "¿Cuándo toca la primera revisión técnica de un auto particular?",
+    "respuesta": "La orientación del MTC indica que corresponde a partir del cuarto año contado desde la fabricación para vehículos particulares. Verifica el calendario y la categoría de uso, y acude a un CITV autorizado.",
+    "estado": "Fuente oficial",
+    "palabras": "revisión inspección técnica citv cuarto año plazos uno particular placa vencimiento",
+    "fuentes": [
+      {
+        "nombre": "Revisión técnica vehicular · MTC",
+        "url": "https://www.gob.pe/institucion/mtc/pages/397-revision-tecnica-vehicular"
+      }
+    ]
+  },
+  {
+    "id": "impuesto-vehicular",
+    "categoria": "Trámites en Perú",
+    "pregunta": "¿Dónde declaro el auto para el impuesto vehicular?",
+    "respuesta": "En Lima, el SAT describe la inscripción vehicular y la declaración del impuesto en su guía virtual. Si el trámite corresponde a otra provincia, consulta el portal de tu municipalidad provincial. Revisa el plazo aplicable a la compra e inscripción de tu unidad.",
+    "estado": "Fuente oficial",
+    "palabras": "impuesto municipal registro declarar municipalidad sat patrimonio vehicular declaración jurada inscripción",
+    "fuentes": [
+      {
+        "nombre": "Guía de Agencia Virtual · SAT de Lima",
+        "url": "https://www.sat.gob.pe/agenciavirtual/guiainteractiva/"
+      }
+    ]
   }
 ]
