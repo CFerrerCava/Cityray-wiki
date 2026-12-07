@@ -9,7 +9,7 @@ const form = document.querySelector('#ask-form');
 const questionInput = document.querySelector('#question');
 const askButton = document.querySelector('#ask-button');
 const conversation = document.querySelector('#conversation');
-const greeting = conversation.firstElementChild;
+const faqPage = './preguntas.html';
 const clearChat = document.querySelector('#clear-chat');
 const suggestions = [...document.querySelectorAll('#suggestions button')];
 const themeToggle = document.querySelector('#theme-toggle');
@@ -105,19 +105,7 @@ function showAnswer(answer, response, matches, generated) {
   answer.replaceChildren(node('p', title, 'message-label'), node('p', response, 'message-text'));
   if (matches.length) {
     answer.append(node('strong', 'Fichas consultadas'));
-    answer.append(linkList(matches.map(entry => {
-      const item = link(entry.pregunta, '#' + entry.id);
-      item.addEventListener('click', () => {
-        if (!document.getElementById(entry.id)) {
-          search.value = category.value = evidence.value = '';
-          render();
-        }
-        const details = document.getElementById(entry.id);
-        details.open = true;
-        details.scrollIntoView();
-      });
-      return item;
-    })));
+    answer.append(linkList(matches.map(entry => link(entry.pregunta, faqPage + '#' + entry.id))));
   }
   answer.classList.remove('is-pending');
   if (atEnd) {
@@ -177,12 +165,46 @@ async function ask(event) {
   }
 }
 
-clearChat.addEventListener('click', () => {
-  conversation.replaceChildren(greeting);
-  questionInput.value = '';
-  questionInput.focus({ preventScroll: true });
-  clearChat.hidden = true;
-});
+function initFaq() {
+  for (const name of new Set(entries.map(entry => entry.categoria))) {
+    category.add(new Option(name, name));
+  }
+  for (const name of new Set(entries.map(entry => entry.estado))) {
+    evidence.add(new Option(name, name));
+  }
+  search.addEventListener('input', render);
+  category.addEventListener('change', render);
+  evidence.addEventListener('change', render);
+  window.addEventListener('hashchange', () => openEntryFromHash(true));
+  for (const control of [search, category, evidence]) control.disabled = false;
+  render();
+  if (location.hash) requestAnimationFrame(() => openEntryFromHash(true));
+}
+
+function redirectOldFaqLink() {
+  const hash = location.hash;
+  if (hash === '#preguntas' || entries.some(entry => '#' + entry.id === hash)) {
+    location.replace(faqPage + hash);
+  }
+}
+
+function initChat() {
+  const greeting = conversation.firstElementChild;
+  clearChat.addEventListener('click', () => {
+    conversation.replaceChildren(greeting);
+    questionInput.value = '';
+    questionInput.focus({ preventScroll: true });
+    clearChat.hidden = true;
+  });
+  form.addEventListener('submit', ask);
+  for (const button of suggestions) {
+    button.addEventListener('click', () => {
+      questionInput.value = button.textContent;
+      form.requestSubmit();
+    });
+  }
+  for (const control of [questionInput, askButton, ...suggestions]) control.disabled = false;
+}
 
 async function loadWiki() {
   try {
@@ -195,31 +217,16 @@ async function loadWiki() {
     )) throw new Error('Formato de consultas inválido');
 
     entries = data;
-    for (const name of new Set(entries.map(entry => entry.categoria))) {
-      category.add(new Option(name, name));
+    if (results) {
+      initFaq();
+    } else {
+      redirectOldFaqLink();
+      window.addEventListener('hashchange', redirectOldFaqLink);
+      initChat();
     }
-    for (const name of new Set(entries.map(entry => entry.estado))) {
-      evidence.add(new Option(name, name));
-    }
-    search.addEventListener('input', render);
-    category.addEventListener('change', render);
-    evidence.addEventListener('change', render);
-    window.addEventListener('hashchange', () => openEntryFromHash(true));
-    form.addEventListener('submit', ask);
-    for (const button of suggestions) {
-      button.addEventListener('click', () => {
-        questionInput.value = button.textContent;
-        form.requestSubmit();
-      });
-    }
-    for (const control of [search, category, evidence, questionInput, askButton, ...suggestions]) {
-      control.disabled = false;
-    }
-    render();
-    if (location.hash) requestAnimationFrame(() => openEntryFromHash(true));
   } catch {
-    status.textContent = 'No se pudieron cargar las consultas. Vuelve a cargar la página.';
-    conversation.append(node('p', 'La base de conocimiento no está disponible.', 'message message-wiki'));
+    if (status) status.textContent = 'No se pudieron cargar las consultas. Vuelve a cargar la página.';
+    if (conversation) conversation.append(node('p', 'La base de conocimiento no está disponible.', 'message message-wiki'));
   }
 }
 

@@ -19,19 +19,19 @@
     <div class="wrap topbar">
       <a class="brand" href="./">Cityray <span>Perú</span></a>
       <nav aria-label="Navegación principal">
-        <a href="#preguntas">Preguntas</a>
-        <a href="#asistente">Asistente</a>
+        <a href="#asistente" aria-current="page">Asistente</a>
+        <a href="./preguntas.html">Preguntas frecuentes</a>
         <button type="button" id="theme-toggle" aria-pressed="false" hidden>Modo oscuro</button>
       </nav>
     </div>
   </header>
 
-  <main class="wrap">
+  <main class="wrap home">
     <section class="intro" aria-labelledby="titulo">
       <p class="eyebrow">WIKI DE PROPIETARIOS</p>
       <h1 id="titulo">Geely Cityray en Perú</h1>
       <p>Encuentra respuestas sobre tu Cityray, desde la primera entrega hasta el mantenimiento. Las fichas indican de dónde viene cada respuesta.</p>
-      <a class="jump" href="#preguntas">Explorar preguntas <span aria-hidden="true">↓</span></a>
+      <a class="jump" href="./preguntas.html">Explorar preguntas frecuentes <span aria-hidden="true">→</span></a>
     </section>
 
     <section class="assistant" id="asistente" aria-labelledby="assistant-title">
@@ -55,24 +55,6 @@
         </form>
         <p id="chat-privacy">Evita incluir placas, VIN o datos personales.</p>
       </div>
-    </section>
-
-    <section id="preguntas" class="faq" aria-labelledby="faq-title">
-      <h2 id="faq-title">Preguntas frecuentes</h2>
-      <div class="filters">
-        <label>Buscar
-          <input id="q" type="search" placeholder="Mantenimiento, CarPlay, GLP…" disabled>
-        </label>
-        <label>Categoría
-          <select id="cat" disabled><option value="">Todas</option></select>
-        </label>
-        <label>Estado de la respuesta
-          <select id="evidence" disabled><option value="">Todos</option></select>
-        </label>
-      </div>
-      <p id="status" role="status">Cargando consultas…</p>
-      <div id="results"></div>
-      <noscript>Activa JavaScript para consultar la wiki.</noscript>
     </section>
   </main>
   <footer class="wrap">Proyecto comunitario independiente de Geely · <a href="./wiki.md">Versión de lectura</a></footer>
