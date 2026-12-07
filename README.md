@@ -47,13 +47,17 @@ script del Worker y el [binding AI](https://developers.cloudflare.com/workers-ai
 
 El asistente selecciona el modelo
 [`@cf/meta/llama-3.3-70b-instruct-fp8-fast`](https://developers.cloudflare.com/workers-ai/models/llama-3.3-70b-instruct-fp8-fast/).
-La función en `/api/consulta` recupera hasta tres fichas locales,
-envía la consulta y sus respuestas a Workers AI y devuelve enlaces a las fichas
-consultadas junto con la síntesis. Si el binding o el modelo no están disponibles,
-el asistente muestra una respuesta de la wiki. Las consultas que corresponden a
-las fichas de seguridad más urgentes se muestran directamente desde la wiki.
-Para comprobar la conexión tras el despliegue, pregunta «¿Qué aceite usa la Cityray?»
-y busca el estado «Respuesta generada con IA».
+La función en `/api/consulta` recupera hasta tres fichas locales y devuelve
+enlaces a las fichas consultadas junto con la síntesis de Workers AI. El chat
+mantiene los tres intercambios más recientes en memoria para entender preguntas
+de seguimiento. Las fichas aportan los datos de la respuesta. Limpiar el chat o
+recargar la página borra el contexto.
+
+Si el binding o el modelo no están disponibles, el asistente muestra una respuesta
+de la wiki o enlaza la ficha del tema si la pregunta es de seguimiento. Las fichas
+de seguridad más urgentes se muestran directamente desde la wiki. Para probar el
+contexto tras el despliegue, pregunta «¿Qué aceite usa la Cityray?» y luego
+«¿Y cuántos litros lleva?».
 
 ## Ampliar la wiki
 

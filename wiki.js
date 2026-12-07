@@ -1,4 +1,4 @@
-import { searchEntries } from './search.mjs';
+import { followUpFallback, recentTurnLimit, searchConversation, searchEntries } from './search.mjs';
 
 const search = document.querySelector('#q');
 const category = document.querySelector('#cat');
@@ -17,6 +17,7 @@ const systemTheme = matchMedia('(prefers-color-scheme: dark)');
 
 let entries = [];
 let remoteAvailable = true;
+const recentTurns = [];
 
 function updateThemeToggle() {
   const theme = document.documentElement.dataset.theme;
@@ -98,7 +99,7 @@ function render() {
   openEntryFromHash();
 }
 
-function showAnswer(answer, response, matches, generated) {
+function showAnswer(answer, question, response, matches, generated) {
   const atEnd = conversation.scrollHeight - conversation.clientHeight - conversation.scrollTop < 8;
   const title = generated ? 'Respuesta generada con IA' :
     matches.length ? `Respuesta de la wiki · ${matches[0].estado}` : 'Consulta sin coincidencias';
@@ -112,6 +113,8 @@ function showAnswer(answer, response, matches, generated) {
     const answerTop = answer.getBoundingClientRect().top - conversation.getBoundingClientRect().top;
     conversation.scrollTop += Math.max(0, answerTop - 12);
   }
+  recentTurns.push({ pregunta: question, respuesta: matches.length ? response.slice(0, 500) : '' });
+  if (recentTurns.length > recentTurnLimit) recentTurns.shift();
 }
 
 async function ask(event) {
@@ -131,18 +134,12 @@ async function ask(event) {
   clearChat.hidden = false;
   for (const control of [askButton, clearChat, ...suggestions]) control.disabled = true;
   try {
-    const matches = searchEntries(entries, question, { assistant: true, limit: 3 });
-    if (!matches.length) {
-      showAnswer(answer, 'La wiki todavía no tiene una respuesta para esta consulta. Prueba con el síntoma, repuesto o función que te interesa.', [], false);
-      return;
-    }
-
     let response;
     if (remoteAvailable) {
       response = await fetch('./api/consulta', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ pregunta: question }),
+        body: JSON.stringify({ pregunta: question, historial: recentTurns }),
         signal: AbortSignal.timeout(8000),
       }).catch(() => null);
     }
@@ -154,12 +151,14 @@ async function ask(event) {
           ? data.referencias.map(id => entries.find(entry => entry.id === id)).filter(Boolean)
           : [];
         if (typeof data?.respuesta === 'string' && data.respuesta.trim() && cited.length) {
-          showAnswer(answer, data.respuesta, cited, data.modo === 'ia');
+          showAnswer(answer, question, data.respuesta, cited, data.modo === 'ia');
           return;
         }
       }
     }
-    showAnswer(answer, matches[0].respuesta, matches, false);
+    const { matches, followUp } = searchConversation(entries, question, recentTurns);
+    const fallback = 'La wiki todavía no tiene una respuesta para esta consulta. Prueba con el síntoma, repuesto o función que te interesa.';
+    showAnswer(answer, question, followUp ? followUpFallback : matches[0]?.respuesta ?? fallback, matches, false);
   } finally {
     for (const control of [askButton, clearChat, ...suggestions]) control.disabled = false;
   }
@@ -191,6 +190,7 @@ function redirectOldFaqLink() {
 function initChat() {
   const greeting = conversation.firstElementChild;
   clearChat.addEventListener('click', () => {
+    recentTurns.length = 0;
     conversation.replaceChildren(greeting);
     questionInput.value = '';
     questionInput.focus({ preventScroll: true });
