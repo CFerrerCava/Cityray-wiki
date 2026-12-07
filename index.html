@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cityray Perú Wiki</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;font:16px system-ui;background:#f4f6f9;color:#172334}
+    header{background:#14202d;color:white;padding:36px 24px}
+    main,header>div{max-width:900px;margin:auto}
+    main{padding:20px}
+    input,select{padding:12px;border:1px solid #aab4c2;border-radius:8px;font:inherit;width:100%;margin:6px 0}
+    details{background:white;border:1px solid #dce2e9;border-radius:10px;padding:16px;margin:12px 0}
+    summary{font-weight:650;cursor:pointer}
+    small{color:#536477}
+    footer{padding:20px;text-align:center}
+    h1{margin:0}
+    p{line-height:1.6}
+    select {min-width: 0;}
+    details {overflow-wrap: anywhere;}
+  </style>
+  <script src="./wiki.js" defer></script>
+</head>
+<body>
+  <header>
+    <div>
+      <small style="color:#b9c8d9">COMMUNITY WIKI</small>
+      <h1>Cityray Perú</h1>
+      <p>Conocimiento de propietarios, en un solo lugar.</p>
+    </div>
+  </header>
+  <main>
+    <p>Borrador comunitario · No es documentación oficial de Geely.</p>
+    <input id="q" type="search" placeholder="Buscar preguntas, PSI, mantenimiento…" aria-label="Buscar" disabled>
+    <select id="cat" aria-label="Categoría" disabled>
+      <option value="">Todas las categorías</option>
+    </select>
+    <p id="status" role="status">Cargando consultas…</p>
+    <div id="results"></div>
+    <noscript>Activa JavaScript para consultar la wiki.</noscript>
+  </main>
+  <footer>Proyecto comunitario independiente</footer>
+</body>
+</html>

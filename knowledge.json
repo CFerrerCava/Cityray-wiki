@@ -1,0 +1,44 @@
+[
+  {
+    "categoria": "Neumáticos y frenos",
+    "pregunta": "¿Cuántos PSI utilizan los propietarios?",
+    "respuesta": "Se mencionan 30–35 PSI, con referencias a 33 y 35. Son experiencias, no especificaciones oficiales. Verificar la etiqueta del vehículo en frío.",
+    "estado": "Experiencia comunitaria; no validación oficial"
+  },
+  {
+    "categoria": "Multimedia y conectividad",
+    "pregunta": "¿Cómo conectar Android a la pantalla?",
+    "respuesta": "Se mencionan CarbitLink para duplicación de pantalla y adaptadores Carlinkit, Inno y Autodo. Confirmar compatibilidad con la versión del vehículo.",
+    "estado": "Experiencia comunitaria; no validación oficial"
+  },
+  {
+    "categoria": "Mantenimiento",
+    "pregunta": "¿Cuánto cuesta el primer mantenimiento?",
+    "respuesta": "Un integrante consulta por una cotización superior a S/ 1,200 en Incamotors; no se confirma tarifa ni alcance. Solicitar presupuesto desglosado.",
+    "estado": "Experiencia comunitaria; no validación oficial"
+  },
+  {
+    "categoria": "Fallas y soluciones",
+    "pregunta": "¿Qué pasa si falla el medidor de combustible?",
+    "respuesta": "Un propietario reporta una falla desde la entrega y falta de solución. No se confirma la causa ni reparación. Solicitar diagnóstico por garantía.",
+    "estado": "Experiencia comunitaria; no validación oficial"
+  },
+  {
+    "categoria": "Garantías y seguros",
+    "pregunta": "¿Instalar una dashcam afecta la garantía?",
+    "respuesta": "Se discuten conexiones a batería y caja de fusibles, sin confirmación de garantía. Consultar por escrito al concesionario antes de modificar el cableado.",
+    "estado": "Experiencia comunitaria; no validación oficial"
+  },
+  {
+    "categoria": "Motor y combustible",
+    "pregunta": "¿Qué refrigerante utilizan los propietarios?",
+    "respuesta": "Se menciona un refrigerante rosado 50/50 de forma anecdótica. No se establece la especificación oficial; no elegir por color únicamente.",
+    "estado": "Experiencia comunitaria; no validación oficial"
+  },
+  {
+    "categoria": "Accesorios y detailing",
+    "pregunta": "¿El undercoating incluye zincado?",
+    "respuesta": "Un integrante distingue entre cotizaciones de undercoating y zincado. No se confirma que ambos estén incluidos. Solicitar alcance detallado.",
+    "estado": "Experiencia comunitaria; no validación oficial"
+  }
+]
